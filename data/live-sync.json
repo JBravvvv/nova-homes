@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-28T16:53:54Z",
+ "ran_at": "2026-11-28T23:41:11Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -11,14 +11,14 @@
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "Progress Residential": {
-   "ok": true,
-   "found": 29,
-   "error": null
-  },
   "Invitation Homes": {
    "ok": true,
    "found": 10,
+   "error": null
+  },
+  "Progress Residential": {
+   "ok": true,
+   "found": 24,
    "error": null
   },
   "AMH": {
@@ -26,11 +26,10 @@
    "found": 32,
    "error": null
   },
-  "Tricon Residential": {
+  "Rentable": {
    "ok": true,
-   "found": 2,
-   "error": null,
-   "note": "9 in-area homes in sitemap, 5 not yet in homes.json"
+   "found": 84,
+   "error": null
   },
   "AppFolio": {
    "ok": true,
@@ -38,26 +37,27 @@
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Rentable": {
-   "ok": true,
-   "found": 82,
-   "error": null
-  },
   "Zumper": {
    "ok": true,
    "found": 150,
-   "error": null
-  },
-  "Redfin": {
-   "ok": true,
-   "found": 2598,
    "error": null
   },
   "Craigslist": {
    "ok": true,
    "found": 9,
    "error": null,
-   "note": "123 new postings seen, 15 detail pages fetched"
+   "note": "152 new postings seen, 15 detail pages fetched"
+  },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 3,
+   "error": null,
+   "note": "10 in-area homes in sitemap, 6 not yet in homes.json"
+  },
+  "Redfin": {
+   "ok": true,
+   "found": 2602,
+   "error": null
   },
   "Realtor.com": {
    "ok": false,
@@ -75,32 +75,31 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 3114,
+ "candidates": 3116,
  "dropped": {
-  "in_homes": 2132,
+  "in_homes": 2126,
   "bad": 68,
-  "merged": 1,
-  "under_floor": 909
+  "merged": 0,
+  "under_floor": 919
  },
- "new": 4,
+ "new": 3,
  "verified": {
-  "confirmed": 2448,
-  "not_seen": 364,
-  "unchanged": 1398,
+  "confirmed": 2451,
+  "not_seen": 363,
+  "unchanged": 1403,
   "gone": 0,
-  "back": 2
+  "back": 3
  },
  "updated": {
-  "photos": 2,
-  "rent": 4,
-  "available": 4
+  "photos": 1,
+  "rent": 10,
+  "available": 1
  },
- "homes_total": 5062,
+ "homes_total": 5065,
  "added": [
-  "mesa-1151-n-estrada",
-  "gilbert-750-e-eagle-ln",
-  "tempe-3722-s-grandview-ave",
-  "tempe-317-s-beck"
+  "scottsdale-8405-e-san-pedro-dr",
+  "tempe-280-s-evergreen-rd-unit-1352",
+  "gilbert-4297-e-michelle-ave"
  ],
  "wrote": true
 }
