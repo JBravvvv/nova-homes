@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-30T00:17:29Z",
+ "ran_at": "2026-11-30T08:41:39Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 83,
+   "found": 87,
    "error": null
   },
   "Zumper": {
@@ -44,20 +44,20 @@
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 2,
+   "found": 3,
    "error": null,
-   "note": "9 in-area homes in sitemap, 5 not yet in homes.json"
-  },
-  "Craigslist": {
-   "ok": true,
-   "found": 5,
-   "error": null,
-   "note": "154 new postings seen, 15 detail pages fetched"
+   "note": "14 in-area homes in sitemap, 7 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 2579,
+   "found": 2549,
    "error": null
+  },
+  "Craigslist": {
+   "ok": true,
+   "found": 10,
+   "error": null,
+   "note": "150 new postings seen, 15 detail pages fetched"
   },
   "Realtor.com": {
    "ok": false,
@@ -75,30 +75,34 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 3087,
+ "candidates": 3067,
  "dropped": {
-  "in_homes": 2129,
+  "in_homes": 2122,
   "bad": 68,
-  "merged": 0,
-  "under_floor": 888
+  "merged": 1,
+  "under_floor": 870
  },
- "new": 2,
+ "new": 6,
  "verified": {
-  "confirmed": 2434,
+  "confirmed": 2409,
   "not_seen": 375,
-  "unchanged": 1398,
-  "gone": 0,
+  "unchanged": 1427,
+  "gone": 19,
   "back": 2
  },
  "updated": {
   "photos": 2,
-  "rent": 17,
-  "available": 2
+  "rent": 10,
+  "available": 0
  },
- "homes_total": 5071,
+ "homes_total": 5077,
  "added": [
-  "gilbert-1081-n-monterey-st",
-  "gilbert-1683-s-heritage-dr"
+  "arcadia-4422-e-roma-ave",
+  "scottsdale-5109-e-kathleen-rd",
+  "mesa-4202-e-broadway-rd-176",
+  "gilbert-2442-e-kent-ave",
+  "gilbert-3687-e-oxford-ln",
+  "tempe-1281-e-hermosa-dr"
  ],
  "wrote": true
 }
