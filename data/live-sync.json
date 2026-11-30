@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-30T08:41:39Z",
+ "ran_at": "2026-11-30T23:24:53Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,46 +18,46 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 24,
+   "found": 27,
    "error": null
   },
   "AMH": {
    "ok": true,
-   "found": 31,
+   "found": 35,
    "error": null
   },
   "AppFolio": {
    "ok": true,
-   "found": 203,
+   "found": 202,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
   "Rentable": {
    "ok": true,
-   "found": 87,
+   "found": 84,
    "error": null
   },
   "Zumper": {
-   "ok": true,
-   "found": 150,
-   "error": null
+   "ok": false,
+   "found": 0,
+   "error": "RuntimeError: no __PRELOADED_STATE__"
   },
   "Tricon Residential": {
    "ok": true,
    "found": 3,
    "error": null,
-   "note": "14 in-area homes in sitemap, 7 not yet in homes.json"
-  },
-  "Redfin": {
-   "ok": true,
-   "found": 2549,
-   "error": null
+   "note": "22 in-area homes in sitemap, 14 not yet in homes.json"
   },
   "Craigslist": {
    "ok": true,
    "found": 10,
    "error": null,
-   "note": "150 new postings seen, 15 detail pages fetched"
+   "note": "146 new postings seen, 15 detail pages fetched"
+  },
+  "Redfin": {
+   "ok": true,
+   "found": 2532,
+   "error": null
   },
   "Realtor.com": {
    "ok": false,
@@ -75,34 +75,38 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 3067,
+ "candidates": 2903,
  "dropped": {
-  "in_homes": 2122,
-  "bad": 68,
-  "merged": 1,
-  "under_floor": 870
+  "in_homes": 2003,
+  "bad": 64,
+  "merged": 2,
+  "under_floor": 824
  },
- "new": 6,
+ "new": 10,
  "verified": {
-  "confirmed": 2409,
-  "not_seen": 375,
-  "unchanged": 1427,
-  "gone": 19,
-  "back": 2
+  "confirmed": 2369,
+  "not_seen": 355,
+  "unchanged": 1475,
+  "gone": 2,
+  "back": 1
  },
  "updated": {
-  "photos": 2,
-  "rent": 10,
-  "available": 0
+  "photos": 4,
+  "rent": 21,
+  "available": 5
  },
- "homes_total": 5077,
+ "homes_total": 5087,
  "added": [
-  "arcadia-4422-e-roma-ave",
-  "scottsdale-5109-e-kathleen-rd",
-  "mesa-4202-e-broadway-rd-176",
-  "gilbert-2442-e-kent-ave",
-  "gilbert-3687-e-oxford-ln",
-  "tempe-1281-e-hermosa-dr"
+  "ahwatukee-13606-s-41st-pl",
+  "scottsdale-8171-e-del-cuarzo-dr",
+  "scottsdale-8356-e-san-ricardo-dr",
+  "gilbert-828-n-pine-ct",
+  "gilbert-1751-e-redfield-rd",
+  "gilbert-4635-s-boulder-ct",
+  "chandler-2614-e-waterview-ct",
+  "chandler-1555-s-danielson-way",
+  "chandler-3555-s-jasmine-dr",
+  "gilbert-1101-sandy-banks"
  ],
  "wrote": true
 }
