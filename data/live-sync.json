@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-30T23:24:53Z",
+ "ran_at": "2026-12-01T16:06:01Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,7 +18,7 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 27,
+   "found": 21,
    "error": null
   },
   "AMH": {
@@ -26,27 +26,21 @@
    "found": 35,
    "error": null
   },
-  "AppFolio": {
-   "ok": true,
-   "found": 202,
-   "error": null,
-   "note": "21 manager sites; 0 failed"
-  },
   "Rentable": {
    "ok": true,
-   "found": 84,
+   "found": 83,
    "error": null
+  },
+  "AppFolio": {
+   "ok": true,
+   "found": 203,
+   "error": null,
+   "note": "21 manager sites; 0 failed"
   },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
-  },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 3,
-   "error": null,
-   "note": "22 in-area homes in sitemap, 14 not yet in homes.json"
   },
   "Craigslist": {
    "ok": true,
@@ -54,9 +48,15 @@
    "error": null,
    "note": "146 new postings seen, 15 detail pages fetched"
   },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 1,
+   "error": null,
+   "note": "7 in-area homes in sitemap, 4 not yet in homes.json"
+  },
   "Redfin": {
    "ok": true,
-   "found": 2532,
+   "found": 2596,
    "error": null
   },
   "Realtor.com": {
@@ -75,38 +75,101 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2903,
+ "candidates": 2959,
  "dropped": {
-  "in_homes": 2003,
-  "bad": 64,
-  "merged": 2,
-  "under_floor": 824
+  "in_homes": 1987,
+  "bad": 63,
+  "merged": 1,
+  "under_floor": 835
  },
- "new": 10,
+ "new": 73,
  "verified": {
-  "confirmed": 2369,
-  "not_seen": 355,
-  "unchanged": 1475,
-  "gone": 2,
-  "back": 1
+  "confirmed": 2363,
+  "not_seen": 426,
+  "unchanged": 1420,
+  "gone": 0,
+  "back": 2
  },
  "updated": {
-  "photos": 4,
-  "rent": 21,
-  "available": 5
+  "photos": 7,
+  "rent": 32,
+  "available": 12
  },
- "homes_total": 5087,
+ "homes_total": 5160,
  "added": [
-  "ahwatukee-13606-s-41st-pl",
-  "scottsdale-8171-e-del-cuarzo-dr",
-  "scottsdale-8356-e-san-ricardo-dr",
-  "gilbert-828-n-pine-ct",
-  "gilbert-1751-e-redfield-rd",
-  "gilbert-4635-s-boulder-ct",
-  "chandler-2614-e-waterview-ct",
-  "chandler-1555-s-danielson-way",
-  "chandler-3555-s-jasmine-dr",
-  "gilbert-1101-sandy-banks"
+  "arcadia-4845-e-fairmount-ave",
+  "ahwatukee-4647-e-lavender-ln",
+  "scottsdale-821-n-87th-pl",
+  "gilbert-2576-e-brooks-st",
+  "mesa-2508-e-inverness-ave",
+  "mesa-2565-e-southern-ave-114",
+  "gilbert-1329-e-harrison-st",
+  "chandler-2290-e-wildhorse-pl",
+  "gilbert-1074-e-rojo-way",
+  "chandler-4221-s-danyell-dr",
+  "tempe-1121-e-concorda-dr",
+  "tempe-1013-e-broadmor-dr",
+  "tempe-1025-e-campus-dr",
+  "tempe-1703-e-wesleyan-dr",
+  "tempe-1122-e-loma-vista-dr",
+  "tempe-1672-e-bishop-dr",
+  "tempe-2925-s-rita-ln",
+  "tempe-2726-s-rita-ln",
+  "tempe-1877-e-loma-vista-dr",
+  "tempe-1113-e-balboa-dr",
+  "tempe-1100-e-balboa-dr",
+  "tempe-1205-e-fairmont-dr",
+  "tempe-1855-e-loma-vista-dr",
+  "tempe-1001-e-broadmor-dr",
+  "tempe-1818-e-palmcroft-dr",
+  "tempe-1113-e-bishop-dr",
+  "tempe-1676-e-verlea-dr",
+  "tempe-1123-e-del-rio-dr",
+  "tempe-1103-e-concorda-dr",
+  "tempe-1930-e-palmcroft-dr",
+  "tempe-1272-e-loma-vista-dr",
+  "tempe-1527-w-5th-st",
+  "tempe-501-e-alameda-dr",
+  "tempe-924-e-wesleyan-dr",
+  "tempe-525-e-alameda-dr",
+  "tempe-910-e-loyola-dr",
+  "tempe-1250-w-12th-pl",
+  "tempe-922-e-campus-dr",
+  "tempe-1733-n-la-rosa-dr",
+  "tempe-1024-e-manhatton-dr",
+  "tempe-3319-s-los-feliz-dr",
+  "tempe-1203-e-carson-dr",
+  "tempe-1743-e-pebble-beach-dr",
+  "tempe-1317-e-fremont-dr",
+  "tempe-1255-e-la-jolla-dr",
+  "tempe-1248-e-malibu-dr",
+  "tempe-1034-e-carter-dr",
+  "tempe-1420-e-ellis-dr",
+  "tempe-3342-s-terrace-rd",
+  "tempe-3327-s-newberry-rd",
+  "tempe-2009-e-carson-dr",
+  "tempe-4716-s-dorsey-ln",
+  "tempe-4503-s-butte-ave",
+  "tempe-1024-e-riviera-dr",
+  "tempe-1272-e-manhatton-dr",
+  "tempe-1304-e-carter-dr",
+  "tempe-307-e-riviera-dr",
+  "tempe-507-e-riviera-dr",
+  "tempe-103-e-minton-dr",
+  "tempe-401-e-carson-dr",
+  "tempe-110-e-manhatton-dr",
+  "tempe-606-e-carson-dr",
+  "tempe-324-e-riviera-dr",
+  "tempe-433-e-riviera-dr",
+  "tempe-4511-s-grandview-ave",
+  "tempe-513-e-laguna-dr",
+  "tempe-301-e-riviera-dr",
+  "tempe-630-e-laguna-dr",
+  "tempe-505-e-carson-dr",
+  "tempe-216-e-riviera-dr",
+  "tempe-520-e-manhatton-dr",
+  "mesa-1557-s-parkcrest-cir",
+  "chandler-4197-s-springs-dr"
  ],
  "wrote": true
 }
