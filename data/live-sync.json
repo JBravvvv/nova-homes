@@ -1,63 +1,63 @@
 {
- "ran_at": "2026-12-02T13:53:35Z",
+ "ran_at": "2026-12-03T16:35:45Z",
  "sources": {
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "Zillow": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "Trulia": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+  "Progress Residential": {
+   "ok": true,
+   "found": 25,
+   "error": null
   },
   "Invitation Homes": {
    "ok": true,
    "found": 10,
    "error": null
   },
-  "Progress Residential": {
-   "ok": true,
-   "found": 24,
-   "error": null
-  },
   "AMH": {
    "ok": true,
-   "found": 33,
+   "found": 35,
    "error": null
   },
   "AppFolio": {
    "ok": true,
-   "found": 202,
+   "found": 192,
    "error": null,
    "note": "21 manager sites; 0 failed"
-  },
-  "Rentable": {
-   "ok": true,
-   "found": 87,
-   "error": null
   },
   "Tricon Residential": {
    "ok": true,
    "found": 1,
    "error": null,
-   "note": "7 in-area homes in sitemap, 4 not yet in homes.json"
+   "note": "8 in-area homes in sitemap, 4 not yet in homes.json"
   },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Redfin": {
+  "Rentable": {
    "ok": true,
-   "found": 2613,
+   "found": 85,
    "error": null
   },
   "Craigslist": {
    "ok": true,
-   "found": 6,
+   "found": 5,
    "error": null,
-   "note": "151 new postings seen, 15 detail pages fetched"
+   "note": "152 new postings seen, 15 detail pages fetched"
+  },
+  "Redfin": {
+   "ok": true,
+   "found": 2631,
+   "error": null
   },
   "Realtor.com": {
    "ok": false,
@@ -75,64 +75,60 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2976,
+ "candidates": 2984,
  "dropped": {
-  "in_homes": 2024,
-  "bad": 64,
-  "merged": 4,
-  "under_floor": 848
+  "in_homes": 2041,
+  "bad": 66,
+  "merged": 1,
+  "under_floor": 844
  },
- "new": 36,
+ "new": 32,
  "verified": {
-  "confirmed": 2413,
-  "not_seen": 455,
-  "unchanged": 1416,
-  "gone": 46,
+  "confirmed": 2426,
+  "not_seen": 424,
+  "unchanged": 1426,
+  "gone": 24,
   "back": 2
  },
  "updated": {
-  "photos": 11,
-  "rent": 53,
-  "available": 6
+  "photos": 3,
+  "rent": 95,
+  "available": 9
  },
- "homes_total": 5196,
+ "homes_total": 5228,
  "added": [
-  "arcadia-4236-n-25th-st-unit-25",
-  "arcadia-2532-e-highland-ave",
-  "ahwatukee-3805-e-ironwood-dr",
-  "ahwatukee-3320-e-brookwood-ct",
-  "ahwatukee-1733-w-muirwood-dr",
-  "ahwatukee-4629-e-lavender-ln",
-  "scottsdale-10394-e-hillery-dr",
-  "scottsdale-8140-e-del-joya-dr",
-  "scottsdale-7225-e-harmont-dr",
-  "scottsdale-8325-e-wethersfield-rd-unit-a",
-  "scottsdale-7322-e-sierra-vista-dr",
-  "scottsdale-7808-e-heatherbrae-ave-unit-c",
-  "scottsdale-8409-e-heatherbrae-ave",
-  "scottsdale-1830-n-87th-ter",
-  "arcadia-5416-e-verde-ln",
-  "gilbert-2607-e-brooks-st",
-  "mesa-6925-e-laguna-azul-ave",
-  "mesa-11026-e-shepperd-ave",
-  "gilbert-3425-e-sierra-madre-ave",
-  "mesa-921-s-val-vista-dr-36",
-  "gilbert-835-s-morrison-ln",
-  "gilbert-1101-w-sandy-banks",
-  "mesa-2717-w-medina-ave",
-  "chandler-1546-e-megan-st",
-  "gilbert-2645-s-southwind-dr",
-  "gilbert-2380-s-granite-st",
-  "gilbert-2909-e-country-shadows-st",
-  "gilbert-1138-e-regent-dr",
-  "chandler-139-e-bluejay-dr",
-  "chandler-1795-w-pelican-dr",
-  "tempe-2025-s-college-ave",
-  "tempe-1224-e-greenway-dr",
-  "tempe-1540-e-divot-dr",
-  "tempe-5406-s-college-ave",
-  "scottsdale-19700-n-76th-street-2163",
-  "tempe-123-e-erie"
+  "ahwatukee-12801-s-50th-way",
+  "scottsdale-5118-e-wallace-ave",
+  "scottsdale-23840-n-75th-pl",
+  "scottsdale-8425-n-84th-st",
+  "scottsdale-7629-e-via-de-ventura",
+  "scottsdale-14836-n-62nd-way",
+  "scottsdale-5337-e-gelding-dr",
+  "scottsdale-5813-e-nisbet-rd",
+  "scottsdale-8562-e-indian-school-rd-unit-e",
+  "scottsdale-2210-n-74th-st",
+  "scottsdale-6918-e-avalon-dr",
+  "mesa-2548-e-cicero-st",
+  "mesa-11318-e-pronghorn-ave",
+  "mesa-3133-s-mandy",
+  "gilbert-1303-e-washington-ave",
+  "gilbert-3846-e-perkinsville-st",
+  "chandler-1601-e-shannon-st",
+  "gilbert-1534-e-shannon-st",
+  "chandler-2342-e-flint-st",
+  "gilbert-4913-s-peach-willow-ln",
+  "chandler-3813-e-capricorn-pl",
+  "chandler-1516-w-marlin-dr",
+  "chandler-602-n-sunflower-cir",
+  "chandler-231-s-rush-cir-e",
+  "chandler-4184-w-shannon-st",
+  "chandler-1661-w-bartlett-way",
+  "chandler-763-w-canary-way",
+  "chandler-1323-w-bluejay-dr",
+  "tempe-554-w-19th-st",
+  "tempe-1307-w-12th-st",
+  "gilbert-3662-e-yeager-court",
+  "gilbert-885-s-storment-lane"
  ],
  "wrote": true
 }
