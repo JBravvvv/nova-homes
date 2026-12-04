@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-04T09:41:47Z",
+ "ran_at": "2026-12-04T19:04:29Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,23 +18,23 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 25,
+   "found": 28,
    "error": null
   },
   "AMH": {
    "ok": true,
-   "found": 35,
+   "found": 37,
    "error": null
   },
   "AppFolio": {
    "ok": true,
-   "found": 193,
+   "found": 192,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
   "Rentable": {
    "ok": true,
-   "found": 86,
+   "found": 81,
    "error": null
   },
   "Zumper": {
@@ -44,19 +44,19 @@
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 0,
+   "found": 1,
    "error": null,
-   "note": "10 in-area homes in sitemap, 5 not yet in homes.json"
+   "note": "7 in-area homes in sitemap, 4 not yet in homes.json"
   },
   "Craigslist": {
    "ok": true,
-   "found": 2,
+   "found": 3,
    "error": null,
-   "note": "153 new postings seen, 15 detail pages fetched"
+   "note": "152 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 2656,
+   "found": 2660,
    "error": null
   },
   "Realtor.com": {
@@ -75,61 +75,39 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 3007,
+ "candidates": 3012,
  "dropped": {
-  "in_homes": 2061,
-  "bad": 65,
-  "merged": 1,
-  "under_floor": 847
+  "in_homes": 2088,
+  "bad": 64,
+  "merged": 0,
+  "under_floor": 849
  },
- "new": 33,
+ "new": 11,
  "verified": {
-  "confirmed": 2453,
-  "not_seen": 416,
-  "unchanged": 1417,
-  "gone": 0,
-  "back": 2
+  "confirmed": 2471,
+  "not_seen": 414,
+  "unchanged": 1434,
+  "gone": 9,
+  "back": 0
  },
  "updated": {
-  "photos": 6,
-  "rent": 34,
-  "available": 12
+  "photos": 4,
+  "rent": 12,
+  "available": 4
  },
- "homes_total": 5261,
+ "homes_total": 5272,
  "added": [
-  "arcadia-4461-e-campbell-ave",
-  "arcadia-5802-n-30th-st",
-  "ahwatukee-1638-e-glenhaven-dr",
-  "tempe-1170-w-myrna-ln",
-  "scottsdale-10457-e-monument-dr",
-  "scottsdale-16705-n-50th-way",
-  "scottsdale-7687-e-pozos-dr",
-  "scottsdale-9196-n-103rd-pl",
-  "scottsdale-10050-e-mountainview-lake-dr-10",
-  "scottsdale-10078-e-cochise-dr",
-  "scottsdale-7105-n-via-de-paesia",
-  "scottsdale-7806-n-via-del-sol",
-  "scottsdale-7500-e-mccormick-pkwy-31",
-  "mesa-10549-e-durant-dr",
-  "gilbert-4743-e-olney-ave",
-  "mesa-8422-e-keats-ave",
-  "gilbert-3910-e-sagebrush-st",
-  "gilbert-1000-s-roanoke-st",
-  "gilbert-1227-n-elm-ct",
-  "gilbert-425-w-midland-ln",
-  "gilbert-3457-e-milky-way",
-  "gilbert-2275-s-agnes-ln",
-  "chandler-1472-e-constitution-dr",
-  "gilbert-1500-e-toledo-st",
-  "chandler-2960-e-folley-pl",
-  "chandler-1339-e-weatherby-way",
-  "chandler-544-n-washington-st",
-  "chandler-655-e-winchester-way",
-  "chandler-1345-w-musket-way",
-  "chandler-4175-w-gail-dr",
-  "tempe-723-w-17th-pl",
-  "chandler-2960-e-folley-pl-2",
-  "mesa-4504-s-mole-ave"
+  "arcadia-4401-n-21st-st-unit-5",
+  "scottsdale-24328-n-74th-pl",
+  "scottsdale-12810-e-yucca-st",
+  "gilbert-4558-e-loma-vista-st",
+  "chandler-3434-e-grand-canyon-dr",
+  "chandler-1343-w-indigo-dr",
+  "mesa-3557-s-adelle",
+  "gilbert-1006-s-olympic-dr",
+  "chandler-2363-e-kesler-ln",
+  "scottsdale-7643-e-indian-bend-rd",
+  "tempe-906-s-farmer-a"
  ],
  "wrote": true
 }
