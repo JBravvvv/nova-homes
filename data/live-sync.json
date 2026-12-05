@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-05T13:21:17Z",
+ "ran_at": "2026-12-05T21:54:58Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,23 +18,23 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 24,
+   "found": 22,
    "error": null
   },
   "AMH": {
    "ok": true,
-   "found": 37,
+   "found": 36,
    "error": null
   },
   "AppFolio": {
    "ok": true,
-   "found": 195,
+   "found": 197,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
   "Rentable": {
    "ok": true,
-   "found": 84,
+   "found": 86,
    "error": null
   },
   "Zumper": {
@@ -44,20 +44,20 @@
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 2,
+   "found": 1,
    "error": null,
-   "note": "11 in-area homes in sitemap, 6 not yet in homes.json"
-  },
-  "Redfin": {
-   "ok": true,
-   "found": 2589,
-   "error": null
+   "note": "9 in-area homes in sitemap, 5 not yet in homes.json"
   },
   "Craigslist": {
    "ok": true,
-   "found": 6,
+   "found": 5,
    "error": null,
-   "note": "160 new postings seen, 15 detail pages fetched"
+   "note": "164 new postings seen, 15 detail pages fetched"
+  },
+  "Redfin": {
+   "ok": true,
+   "found": 2588,
+   "error": null
   },
   "Realtor.com": {
    "ok": false,
@@ -75,41 +75,32 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2946,
+ "candidates": 2944,
  "dropped": {
-  "in_homes": 2033,
-  "bad": 63,
-  "merged": 1,
-  "under_floor": 836
+  "in_homes": 2044,
+  "bad": 64,
+  "merged": 0,
+  "under_floor": 832
  },
- "new": 13,
+ "new": 4,
  "verified": {
-  "confirmed": 2403,
-  "not_seen": 421,
-  "unchanged": 1506,
-  "gone": 10,
-  "back": 2
+  "confirmed": 2412,
+  "not_seen": 411,
+  "unchanged": 1510,
+  "gone": 0,
+  "back": 0
  },
  "updated": {
-  "photos": 1,
-  "rent": 33,
-  "available": 5
+  "photos": 4,
+  "rent": 8,
+  "available": 1
  },
- "homes_total": 5292,
+ "homes_total": 5296,
  "added": [
-  "scottsdale-5958-e-bent-tree-dr",
-  "mesa-9435-e-lompoc-ave",
-  "mesa-9629-e-onza-ave",
-  "mesa-1546-w-knowles-ave",
-  "tempe-2117-e-oxford-dr",
-  "chandler-957-e-manor-dr",
-  "chandler-475-s-soho-ln",
-  "chandler-470-s-soho-ln",
-  "chandler-481-s-soho-ln",
-  "tempe-940-e-loma-vista-dr",
-  "tempe-934-e-manhatton-dr",
-  "tempe-404-e-greenway-dr",
-  "mesa-1546-w-knowles-ave-2"
+  "arcadia-4017-n-40th-st-5",
+  "scottsdale-11604-e-raintree-dr",
+  "chandler-200-e-wisteria-dr",
+  "scottsdale-7301-east-minnezona-avenue-unit-1003"
  ],
  "wrote": true
 }
