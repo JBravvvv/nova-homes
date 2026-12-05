@@ -1,24 +1,24 @@
 {
- "ran_at": "2026-12-04T19:04:29Z",
+ "ran_at": "2026-12-05T02:27:17Z",
  "sources": {
   "Zillow": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "Invitation Homes": {
-   "ok": true,
-   "found": 10,
-   "error": null
-  },
   "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "Invitation Homes": {
+   "ok": true,
+   "found": 9,
+   "error": null
+  },
   "Progress Residential": {
    "ok": true,
-   "found": 28,
+   "found": 26,
    "error": null
   },
   "AMH": {
@@ -28,13 +28,13 @@
   },
   "AppFolio": {
    "ok": true,
-   "found": 192,
+   "found": 191,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
   "Rentable": {
    "ok": true,
-   "found": 81,
+   "found": 80,
    "error": null
   },
   "Zumper": {
@@ -44,15 +44,15 @@
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 1,
+   "found": 2,
    "error": null,
-   "note": "7 in-area homes in sitemap, 4 not yet in homes.json"
+   "note": "9 in-area homes in sitemap, 5 not yet in homes.json"
   },
   "Craigslist": {
    "ok": true,
-   "found": 3,
+   "found": 7,
    "error": null,
-   "note": "152 new postings seen, 15 detail pages fetched"
+   "note": "160 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
@@ -77,37 +77,33 @@
  },
  "candidates": 3012,
  "dropped": {
-  "in_homes": 2088,
-  "bad": 64,
-  "merged": 0,
-  "under_floor": 849
+  "in_homes": 2090,
+  "bad": 63,
+  "merged": 1,
+  "under_floor": 851
  },
- "new": 11,
+ "new": 7,
  "verified": {
-  "confirmed": 2471,
-  "not_seen": 414,
-  "unchanged": 1434,
-  "gone": 9,
+  "confirmed": 2470,
+  "not_seen": 423,
+  "unchanged": 1428,
+  "gone": 0,
   "back": 0
  },
  "updated": {
-  "photos": 4,
-  "rent": 12,
+  "photos": 3,
+  "rent": 13,
   "available": 4
  },
- "homes_total": 5272,
+ "homes_total": 5279,
  "added": [
-  "arcadia-4401-n-21st-st-unit-5",
-  "scottsdale-24328-n-74th-pl",
-  "scottsdale-12810-e-yucca-st",
-  "gilbert-4558-e-loma-vista-st",
-  "chandler-3434-e-grand-canyon-dr",
-  "chandler-1343-w-indigo-dr",
-  "mesa-3557-s-adelle",
-  "gilbert-1006-s-olympic-dr",
-  "chandler-2363-e-kesler-ln",
-  "scottsdale-7643-e-indian-bend-rd",
-  "tempe-906-s-farmer-a"
+  "scottsdale-7311-e-wingspan-way",
+  "scottsdale-5354-e-everett-dr",
+  "mesa-2226-e-edgewood-ave",
+  "gilbert-6707-s-giralda-ave",
+  "chandler-1432-s-apache-dr",
+  "chandler-1949-w-grand-canyon-dr",
+  "scottsdale-11500-e-cochise-dr-1009-mirage-crossing-resort-casitas-condominium"
  ],
  "wrote": true
 }
