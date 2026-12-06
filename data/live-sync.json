@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-05T21:54:58Z",
+ "ran_at": "2026-12-06T03:16:03Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,7 +18,7 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 22,
+   "found": 26,
    "error": null
   },
   "AMH": {
@@ -32,32 +32,32 @@
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Rentable": {
+  "Tricon Residential": {
    "ok": true,
-   "found": 86,
-   "error": null
+   "found": 0,
+   "error": null,
+   "note": "5 in-area homes in sitemap, 2 not yet in homes.json"
   },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Tricon Residential": {
+  "Rentable": {
    "ok": true,
-   "found": 1,
-   "error": null,
-   "note": "9 in-area homes in sitemap, 5 not yet in homes.json"
-  },
-  "Craigslist": {
-   "ok": true,
-   "found": 5,
-   "error": null,
-   "note": "164 new postings seen, 15 detail pages fetched"
+   "found": 77,
+   "error": null
   },
   "Redfin": {
    "ok": true,
-   "found": 2588,
+   "found": 2589,
    "error": null
+  },
+  "Craigslist": {
+   "ok": true,
+   "found": 3,
+   "error": null,
+   "note": "163 new postings seen, 15 detail pages fetched"
   },
   "Realtor.com": {
    "ok": false,
@@ -75,32 +75,32 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2944,
+ "candidates": 2937,
  "dropped": {
-  "in_homes": 2044,
+  "in_homes": 2046,
   "bad": 64,
   "merged": 0,
-  "under_floor": 832
+  "under_floor": 823
  },
  "new": 4,
  "verified": {
-  "confirmed": 2412,
-  "not_seen": 411,
-  "unchanged": 1510,
-  "gone": 0,
+  "confirmed": 2411,
+  "not_seen": 483,
+  "unchanged": 1443,
+  "gone": 15,
   "back": 0
  },
  "updated": {
-  "photos": 4,
-  "rent": 8,
-  "available": 1
+  "photos": 1,
+  "rent": 2,
+  "available": 2
  },
- "homes_total": 5296,
+ "homes_total": 5300,
  "added": [
-  "arcadia-4017-n-40th-st-5",
-  "scottsdale-11604-e-raintree-dr",
-  "chandler-200-e-wisteria-dr",
-  "scottsdale-7301-east-minnezona-avenue-unit-1003"
+  "mesa-1335-e-harmony-cir",
+  "chandler-2404-w-ironwood-dr",
+  "tempe-1030-e-carter-dr",
+  "chandler-2404-w-ironwood-dr-2"
  ],
  "wrote": true
 }
