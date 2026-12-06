@@ -1,12 +1,7 @@
 {
- "ran_at": "2026-12-06T03:16:03Z",
+ "ran_at": "2026-12-06T13:30:36Z",
  "sources": {
   "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -16,14 +11,24 @@
    "found": 9,
    "error": null
   },
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "Progress Residential": {
    "ok": true,
-   "found": 26,
+   "found": 21,
    "error": null
   },
   "AMH": {
    "ok": true,
    "found": 36,
+   "error": null
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 87,
    "error": null
   },
   "AppFolio": {
@@ -32,32 +37,27 @@
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 0,
-   "error": null,
-   "note": "5 in-area homes in sitemap, 2 not yet in homes.json"
-  },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Rentable": {
-   "ok": true,
-   "found": 77,
-   "error": null
-  },
-  "Redfin": {
-   "ok": true,
-   "found": 2589,
-   "error": null
-  },
   "Craigslist": {
+   "ok": true,
+   "found": 2,
+   "error": null,
+   "note": "163 new postings seen, 15 detail pages fetched"
+  },
+  "Tricon Residential": {
    "ok": true,
    "found": 3,
    "error": null,
-   "note": "163 new postings seen, 15 detail pages fetched"
+   "note": "11 in-area homes in sitemap, 6 not yet in homes.json"
+  },
+  "Redfin": {
+   "ok": true,
+   "found": 2559,
+   "error": null
   },
   "Realtor.com": {
    "ok": false,
@@ -75,32 +75,29 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2937,
+ "candidates": 2914,
  "dropped": {
-  "in_homes": 2046,
+  "in_homes": 2026,
   "bad": 64,
   "merged": 0,
   "under_floor": 823
  },
- "new": 4,
+ "new": 1,
  "verified": {
-  "confirmed": 2411,
-  "not_seen": 483,
-  "unchanged": 1443,
-  "gone": 15,
+  "confirmed": 2395,
+  "not_seen": 465,
+  "unchanged": 1466,
+  "gone": 0,
   "back": 0
  },
  "updated": {
-  "photos": 1,
-  "rent": 2,
-  "available": 2
+  "photos": 2,
+  "rent": 8,
+  "available": 1
  },
- "homes_total": 5300,
+ "homes_total": 5301,
  "added": [
-  "mesa-1335-e-harmony-cir",
-  "chandler-2404-w-ironwood-dr",
-  "tempe-1030-e-carter-dr",
-  "chandler-2404-w-ironwood-dr-2"
+  "chandler-1722-e-detroit-st"
  ],
  "wrote": true
 }
