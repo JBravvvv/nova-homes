@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-06T13:30:36Z",
+ "ran_at": "2026-12-06T21:53:20Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,7 +18,7 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 21,
+   "found": 27,
    "error": null
   },
   "AMH": {
@@ -28,7 +28,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 87,
+   "found": 79,
    "error": null
   },
   "AppFolio": {
@@ -46,17 +46,17 @@
    "ok": true,
    "found": 2,
    "error": null,
-   "note": "163 new postings seen, 15 detail pages fetched"
+   "note": "171 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 3,
+   "found": 1,
    "error": null,
-   "note": "11 in-area homes in sitemap, 6 not yet in homes.json"
+   "note": "9 in-area homes in sitemap, 5 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 2559,
+   "found": 2564,
    "error": null
   },
   "Realtor.com": {
@@ -75,29 +75,32 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2914,
+ "candidates": 2915,
  "dropped": {
-  "in_homes": 2026,
-  "bad": 64,
+  "in_homes": 2033,
+  "bad": 63,
   "merged": 0,
-  "under_floor": 823
+  "under_floor": 815
  },
- "new": 1,
+ "new": 4,
  "verified": {
-  "confirmed": 2395,
+  "confirmed": 2390,
   "not_seen": 465,
-  "unchanged": 1466,
+  "unchanged": 1473,
   "gone": 0,
-  "back": 0
+  "back": 1
  },
  "updated": {
-  "photos": 2,
-  "rent": 8,
-  "available": 1
+  "photos": 1,
+  "rent": 10,
+  "available": 2
  },
- "homes_total": 5301,
+ "homes_total": 5305,
  "added": [
-  "chandler-1722-e-detroit-st"
+  "arcadia-2842-e-avenida-olivos",
+  "mesa-432-s-32nd-st-116",
+  "gilbert-1062-e-loma-vista-st",
+  "scottsdale-8338-e-granada"
  ],
  "wrote": true
 }
