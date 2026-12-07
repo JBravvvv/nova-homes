@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-07T03:30:53Z",
+ "ran_at": "2026-12-07T15:22:49Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,17 +18,12 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 23,
+   "found": 24,
    "error": null
   },
   "AMH": {
    "ok": true,
    "found": 36,
-   "error": null
-  },
-  "Rentable": {
-   "ok": true,
-   "found": 76,
    "error": null
   },
   "AppFolio": {
@@ -37,27 +32,32 @@
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 0,
+   "error": null,
+   "note": "10 in-area homes in sitemap, 5 not yet in homes.json"
+  },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Craigslist": {
+  "Rentable": {
    "ok": true,
-   "found": 2,
-   "error": null,
-   "note": "179 new postings seen, 15 detail pages fetched"
-  },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 3,
-   "error": null,
-   "note": "11 in-area homes in sitemap, 6 not yet in homes.json"
+   "found": 86,
+   "error": null
   },
   "Redfin": {
    "ok": true,
-   "found": 2567,
+   "found": 2540,
    "error": null
+  },
+  "Craigslist": {
+   "ok": true,
+   "found": 3,
+   "error": null,
+   "note": "189 new postings seen, 15 detail pages fetched"
   },
   "Realtor.com": {
    "ok": false,
@@ -75,32 +75,32 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2914,
+ "candidates": 2896,
  "dropped": {
-  "in_homes": 2031,
+  "in_homes": 2007,
   "bad": 63,
   "merged": 0,
-  "under_floor": 816
+  "under_floor": 822
  },
  "new": 4,
  "verified": {
-  "confirmed": 2398,
-  "not_seen": 492,
-  "unchanged": 1442,
-  "gone": 42,
+  "confirmed": 2368,
+  "not_seen": 447,
+  "unchanged": 1479,
+  "gone": 0,
   "back": 0
  },
  "updated": {
-  "photos": 0,
-  "rent": 6,
+  "photos": 2,
+  "rent": 7,
   "available": 0
  },
- "homes_total": 5309,
+ "homes_total": 5313,
  "added": [
-  "scottsdale-7413-e-belleview-st",
-  "mesa-11359-e-shepperd-ave",
-  "tempe-1122-e-concorda-dr",
-  "mesa-4911-e-evergreen-st"
+  "scottsdale-10672-n-136th-pl",
+  "scottsdale-6021-e-acoma-dr",
+  "scottsdale-4936-e-evans-dr",
+  "chandler-1492-w-blue-ridge-way"
  ],
  "wrote": true
 }
