@@ -1,7 +1,12 @@
 {
- "ran_at": "2026-12-06T21:53:20Z",
+ "ran_at": "2026-12-07T03:30:53Z",
  "sources": {
   "Zillow": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -11,14 +16,9 @@
    "found": 9,
    "error": null
   },
-  "Trulia": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "Progress Residential": {
    "ok": true,
-   "found": 27,
+   "found": 23,
    "error": null
   },
   "AMH": {
@@ -28,12 +28,12 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 79,
+   "found": 76,
    "error": null
   },
   "AppFolio": {
    "ok": true,
-   "found": 197,
+   "found": 198,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
@@ -46,17 +46,17 @@
    "ok": true,
    "found": 2,
    "error": null,
-   "note": "171 new postings seen, 15 detail pages fetched"
+   "note": "179 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 1,
+   "found": 3,
    "error": null,
-   "note": "9 in-area homes in sitemap, 5 not yet in homes.json"
+   "note": "11 in-area homes in sitemap, 6 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 2564,
+   "found": 2567,
    "error": null
   },
   "Realtor.com": {
@@ -75,32 +75,32 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2915,
+ "candidates": 2914,
  "dropped": {
-  "in_homes": 2033,
+  "in_homes": 2031,
   "bad": 63,
   "merged": 0,
-  "under_floor": 815
+  "under_floor": 816
  },
  "new": 4,
  "verified": {
-  "confirmed": 2390,
-  "not_seen": 465,
-  "unchanged": 1473,
-  "gone": 0,
-  "back": 1
+  "confirmed": 2398,
+  "not_seen": 492,
+  "unchanged": 1442,
+  "gone": 42,
+  "back": 0
  },
  "updated": {
-  "photos": 1,
-  "rent": 10,
-  "available": 2
+  "photos": 0,
+  "rent": 6,
+  "available": 0
  },
- "homes_total": 5305,
+ "homes_total": 5309,
  "added": [
-  "arcadia-2842-e-avenida-olivos",
-  "mesa-432-s-32nd-st-116",
-  "gilbert-1062-e-loma-vista-st",
-  "scottsdale-8338-e-granada"
+  "scottsdale-7413-e-belleview-st",
+  "mesa-11359-e-shepperd-ave",
+  "tempe-1122-e-concorda-dr",
+  "mesa-4911-e-evergreen-st"
  ],
  "wrote": true
 }
