@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-07T15:22:49Z",
+ "ran_at": "2026-12-08T05:01:59Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -13,7 +13,7 @@
   },
   "Invitation Homes": {
    "ok": true,
-   "found": 9,
+   "found": 8,
    "error": null
   },
   "Progress Residential": {
@@ -28,36 +28,36 @@
   },
   "AppFolio": {
    "ok": true,
-   "found": 198,
+   "found": 194,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Tricon Residential": {
+  "Rentable": {
    "ok": true,
-   "found": 0,
-   "error": null,
-   "note": "10 in-area homes in sitemap, 5 not yet in homes.json"
+   "found": 77,
+   "error": null
   },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Rentable": {
+  "Tricon Residential": {
    "ok": true,
-   "found": 86,
-   "error": null
-  },
-  "Redfin": {
-   "ok": true,
-   "found": 2540,
-   "error": null
+   "found": 1,
+   "error": null,
+   "note": "10 in-area homes in sitemap, 7 not yet in homes.json"
   },
   "Craigslist": {
    "ok": true,
    "found": 3,
    "error": null,
-   "note": "189 new postings seen, 15 detail pages fetched"
+   "note": "182 new postings seen, 15 detail pages fetched"
+  },
+  "Redfin": {
+   "ok": true,
+   "found": 2538,
+   "error": null
   },
   "Realtor.com": {
    "ok": false,
@@ -75,32 +75,42 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2896,
+ "candidates": 2881,
  "dropped": {
-  "in_homes": 2007,
-  "bad": 63,
-  "merged": 0,
-  "under_floor": 822
+  "in_homes": 2001,
+  "bad": 64,
+  "merged": 2,
+  "under_floor": 800
  },
- "new": 4,
+ "new": 14,
  "verified": {
-  "confirmed": 2368,
-  "not_seen": 447,
-  "unchanged": 1479,
-  "gone": 0,
-  "back": 0
+  "confirmed": 2357,
+  "not_seen": 488,
+  "unchanged": 1454,
+  "gone": 17,
+  "back": 1
  },
  "updated": {
-  "photos": 2,
-  "rent": 7,
-  "available": 0
+  "photos": 3,
+  "rent": 32,
+  "available": 9
  },
- "homes_total": 5313,
+ "homes_total": 5327,
  "added": [
-  "scottsdale-10672-n-136th-pl",
-  "scottsdale-6021-e-acoma-dr",
-  "scottsdale-4936-e-evans-dr",
-  "chandler-1492-w-blue-ridge-way"
+  "ahwatukee-16643-s-15th-st",
+  "scottsdale-10009-e-gary-rd",
+  "pv-6203-e-gold-dust-ave",
+  "scottsdale-11832-n-oakhurst-way",
+  "mesa-4259-e-contessa-st",
+  "gilbert-945-s-huish-dr",
+  "gilbert-4754-e-redfield-rd",
+  "mesa-726-w-dana-ave",
+  "gilbert-583-e-devon-dr",
+  "chandler-3469-n-seneca-ct",
+  "gilbert-4497-e-willet-st",
+  "chandler-5711-w-linda-ln",
+  "chandler-760-w-cherrywood-dr",
+  "gilbert-3954-e-leslie-dr"
  ],
  "wrote": true
 }
