@@ -1,12 +1,7 @@
 {
- "ran_at": "2026-12-08T05:01:59Z",
+ "ran_at": "2026-12-08T18:27:41Z",
  "sources": {
   "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -16,9 +11,14 @@
    "found": 8,
    "error": null
   },
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "Progress Residential": {
    "ok": true,
-   "found": 24,
+   "found": 23,
    "error": null
   },
   "AMH": {
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 77,
+   "found": 86,
    "error": null
   },
   "Zumper": {
@@ -42,21 +42,21 @@
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 1,
-   "error": null,
-   "note": "10 in-area homes in sitemap, 7 not yet in homes.json"
-  },
   "Craigslist": {
    "ok": true,
-   "found": 3,
+   "found": 4,
    "error": null,
-   "note": "182 new postings seen, 15 detail pages fetched"
+   "note": "179 new postings seen, 15 detail pages fetched"
+  },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 0,
+   "error": null,
+   "note": "10 in-area homes in sitemap, 8 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 2538,
+   "found": 2535,
    "error": null
   },
   "Realtor.com": {
@@ -75,42 +75,36 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2881,
+ "candidates": 2886,
  "dropped": {
-  "in_homes": 2001,
+  "in_homes": 2004,
   "bad": 64,
-  "merged": 2,
-  "under_floor": 800
+  "merged": 0,
+  "under_floor": 810
  },
- "new": 14,
+ "new": 8,
  "verified": {
-  "confirmed": 2357,
-  "not_seen": 488,
-  "unchanged": 1454,
-  "gone": 17,
-  "back": 1
+  "confirmed": 2362,
+  "not_seen": 469,
+  "unchanged": 1467,
+  "gone": 0,
+  "back": 2
  },
  "updated": {
-  "photos": 3,
-  "rent": 32,
-  "available": 9
+  "photos": 4,
+  "rent": 20,
+  "available": 2
  },
- "homes_total": 5327,
+ "homes_total": 5335,
  "added": [
-  "ahwatukee-16643-s-15th-st",
-  "scottsdale-10009-e-gary-rd",
-  "pv-6203-e-gold-dust-ave",
-  "scottsdale-11832-n-oakhurst-way",
-  "mesa-4259-e-contessa-st",
-  "gilbert-945-s-huish-dr",
-  "gilbert-4754-e-redfield-rd",
-  "mesa-726-w-dana-ave",
-  "gilbert-583-e-devon-dr",
-  "chandler-3469-n-seneca-ct",
-  "gilbert-4497-e-willet-st",
-  "chandler-5711-w-linda-ln",
-  "chandler-760-w-cherrywood-dr",
-  "gilbert-3954-e-leslie-dr"
+  "scottsdale-7361-e-casitas-del-rio-dr",
+  "scottsdale-9204-e-aster-dr",
+  "mesa-3537-n-canyon-wash-cir",
+  "mesa-10327-e-el-moro-cir",
+  "gilbert-3719-s-colt-dr",
+  "chandler-4741-w-monterey-st",
+  "tempe-4806-s-dorsey-ln",
+  "tempe-1627-e-la-jolla-dr"
  ],
  "wrote": true
 }
