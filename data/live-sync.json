@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-08T18:27:41Z",
+ "ran_at": "2026-12-09T04:48:15Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -23,7 +23,12 @@
   },
   "AMH": {
    "ok": true,
-   "found": 36,
+   "found": 37,
+   "error": null
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 77,
    "error": null
   },
   "AppFolio": {
@@ -32,11 +37,6 @@
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Rentable": {
-   "ok": true,
-   "found": 86,
-   "error": null
-  },
   "Zumper": {
    "ok": false,
    "found": 0,
@@ -44,9 +44,9 @@
   },
   "Craigslist": {
    "ok": true,
-   "found": 4,
+   "found": 5,
    "error": null,
-   "note": "179 new postings seen, 15 detail pages fetched"
+   "note": "185 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
@@ -56,7 +56,7 @@
   },
   "Redfin": {
    "ok": true,
-   "found": 2535,
+   "found": 2560,
    "error": null
   },
   "Realtor.com": {
@@ -75,36 +75,45 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2886,
+ "candidates": 2904,
  "dropped": {
-  "in_homes": 2004,
-  "bad": 64,
-  "merged": 0,
-  "under_floor": 810
+  "in_homes": 1996,
+  "bad": 65,
+  "merged": 1,
+  "under_floor": 825
  },
- "new": 8,
+ "new": 17,
  "verified": {
-  "confirmed": 2362,
-  "not_seen": 469,
-  "unchanged": 1467,
-  "gone": 0,
-  "back": 2
+  "confirmed": 2360,
+  "not_seen": 492,
+  "unchanged": 1455,
+  "gone": 23,
+  "back": 1
  },
  "updated": {
-  "photos": 4,
-  "rent": 20,
-  "available": 2
+  "photos": 5,
+  "rent": 30,
+  "available": 12
  },
- "homes_total": 5335,
+ "homes_total": 5352,
  "added": [
-  "scottsdale-7361-e-casitas-del-rio-dr",
-  "scottsdale-9204-e-aster-dr",
-  "mesa-3537-n-canyon-wash-cir",
-  "mesa-10327-e-el-moro-cir",
-  "gilbert-3719-s-colt-dr",
-  "chandler-4741-w-monterey-st",
-  "tempe-4806-s-dorsey-ln",
-  "tempe-1627-e-la-jolla-dr"
+  "scottsdale-17735-n-97th-way",
+  "scottsdale-8858-e-palm-ridge-dr",
+  "scottsdale-8302-e-sage-dr",
+  "mesa-3804-n-lomond-cir",
+  "gilbert-2862-e-santa-rosa-dr",
+  "mesa-5813-e-hampton-ave",
+  "mesa-9855-e-lindner-ave",
+  "gilbert-969-s-huish-dr",
+  "mesa-2213-s-saratoga",
+  "chandler-2042-n-arbor-ln",
+  "chandler-1383-e-butler-cir",
+  "gilbert-907-e-wimpole-ave",
+  "chandler-1944-e-aloe-pl",
+  "chandler-1381-s-karen-dr",
+  "chandler-2929-s-colorado-st",
+  "tempe-3909-s-kenneth-pl",
+  "tempe-906-s-farmer"
  ],
  "wrote": true
 }
