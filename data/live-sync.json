@@ -1,52 +1,46 @@
 {
- "ran_at": "2026-12-09T04:48:15Z",
+ "ran_at": "2026-12-09T20:59:39Z",
  "sources": {
   "Zillow": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "Invitation Homes": {
-   "ok": true,
-   "found": 8,
-   "error": null
-  },
   "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "Invitation Homes": {
+   "ok": true,
+   "found": 9,
+   "error": null
+  },
   "Progress Residential": {
    "ok": true,
-   "found": 23,
+   "found": 20,
    "error": null
   },
   "AMH": {
    "ok": true,
-   "found": 37,
-   "error": null
-  },
-  "Rentable": {
-   "ok": true,
-   "found": 77,
+   "found": 38,
    "error": null
   },
   "AppFolio": {
    "ok": true,
-   "found": 194,
+   "found": 200,
    "error": null,
    "note": "21 manager sites; 0 failed"
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 83,
+   "error": null
   },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
-  },
-  "Craigslist": {
-   "ok": true,
-   "found": 5,
-   "error": null,
-   "note": "185 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
@@ -56,8 +50,14 @@
   },
   "Redfin": {
    "ok": true,
-   "found": 2560,
+   "found": 2570,
    "error": null
+  },
+  "Craigslist": {
+   "ok": true,
+   "found": 5,
+   "error": null,
+   "note": "185 new postings seen, 15 detail pages fetched"
   },
   "Realtor.com": {
    "ok": false,
@@ -75,45 +75,52 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2904,
+ "candidates": 2925,
  "dropped": {
-  "in_homes": 1996,
+  "in_homes": 1999,
   "bad": 65,
-  "merged": 1,
-  "under_floor": 825
+  "merged": 4,
+  "under_floor": 833
  },
- "new": 17,
+ "new": 24,
  "verified": {
-  "confirmed": 2360,
-  "not_seen": 492,
-  "unchanged": 1455,
-  "gone": 23,
-  "back": 1
+  "confirmed": 2369,
+  "not_seen": 468,
+  "unchanged": 1466,
+  "gone": 0,
+  "back": 2
  },
  "updated": {
-  "photos": 5,
-  "rent": 30,
-  "available": 12
+  "photos": 2,
+  "rent": 17,
+  "available": 5
  },
- "homes_total": 5352,
+ "homes_total": 5376,
  "added": [
-  "scottsdale-17735-n-97th-way",
-  "scottsdale-8858-e-palm-ridge-dr",
-  "scottsdale-8302-e-sage-dr",
-  "mesa-3804-n-lomond-cir",
-  "gilbert-2862-e-santa-rosa-dr",
-  "mesa-5813-e-hampton-ave",
-  "mesa-9855-e-lindner-ave",
-  "gilbert-969-s-huish-dr",
-  "mesa-2213-s-saratoga",
-  "chandler-2042-n-arbor-ln",
-  "chandler-1383-e-butler-cir",
-  "gilbert-907-e-wimpole-ave",
-  "chandler-1944-e-aloe-pl",
-  "chandler-1381-s-karen-dr",
-  "chandler-2929-s-colorado-st",
-  "tempe-3909-s-kenneth-pl",
-  "tempe-906-s-farmer"
+  "ahwatukee-12831-s-45th-st",
+  "scottsdale-5918-e-woodridge-dr",
+  "scottsdale-12057-n-94th-pl",
+  "scottsdale-10275-e-sweetwater-ave",
+  "scottsdale-8201-e-sheridan-st",
+  "mesa-7553-e-dulciana-cir",
+  "gilbert-4137-e-washington-ct",
+  "gilbert-3950-e-turley-st",
+  "chandler-2400-e-binner-dr",
+  "chandler-764-e-sheffield-ave",
+  "gilbert-6580-s-tanina-st",
+  "gilbert-3788-e-santa-fe-ln",
+  "gilbert-4165-e-thunderheart-trl",
+  "gilbert-2925-e-superstition-dr",
+  "gilbert-1162-e-euclid-ave",
+  "chandler-2524-e-honeysuckle-pl",
+  "chandler-2348-e-palm-beach-dr",
+  "chandler-1221-w-whitten-st",
+  "chandler-4674-w-harrison-st",
+  "chandler-856-w-rockrose-way",
+  "mesa-9360-east-nopal-avenue",
+  "gilbert-2530-e-camellia-dr",
+  "mesa-3623-s-hassett",
+  "chandler-2348-e-palm-beach-dr-2"
  ],
  "wrote": true
 }
