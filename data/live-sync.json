@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-09T20:59:39Z",
+ "ran_at": "2026-12-10T10:25:27Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -13,17 +13,22 @@
   },
   "Invitation Homes": {
    "ok": true,
-   "found": 9,
+   "found": 8,
    "error": null
   },
   "Progress Residential": {
    "ok": true,
-   "found": 20,
+   "found": 17,
    "error": null
   },
   "AMH": {
    "ok": true,
-   "found": 38,
+   "found": 37,
+   "error": null
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 78,
    "error": null
   },
   "AppFolio": {
@@ -32,11 +37,6 @@
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Rentable": {
-   "ok": true,
-   "found": 83,
-   "error": null
-  },
   "Zumper": {
    "ok": false,
    "found": 0,
@@ -44,20 +44,20 @@
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 0,
+   "found": 1,
    "error": null,
    "note": "10 in-area homes in sitemap, 8 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 2570,
+   "found": 1986,
    "error": null
   },
   "Craigslist": {
    "ok": true,
    "found": 5,
    "error": null,
-   "note": "185 new postings seen, 15 detail pages fetched"
+   "note": "189 new postings seen, 15 detail pages fetched"
   },
   "Realtor.com": {
    "ok": false,
@@ -75,52 +75,40 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2925,
+ "candidates": 2332,
  "dropped": {
-  "in_homes": 1999,
-  "bad": 65,
-  "merged": 4,
-  "under_floor": 833
+  "in_homes": 1536,
+  "bad": 47,
+  "merged": 0,
+  "under_floor": 737
  },
- "new": 24,
+ "new": 12,
  "verified": {
-  "confirmed": 2369,
-  "not_seen": 468,
-  "unchanged": 1466,
-  "gone": 0,
-  "back": 2
+  "confirmed": 1867,
+  "not_seen": 953,
+  "unchanged": 1510,
+  "gone": 15,
+  "back": 3
  },
  "updated": {
-  "photos": 2,
-  "rent": 17,
+  "photos": 4,
+  "rent": 28,
   "available": 5
  },
- "homes_total": 5376,
+ "homes_total": 5388,
  "added": [
-  "ahwatukee-12831-s-45th-st",
-  "scottsdale-5918-e-woodridge-dr",
-  "scottsdale-12057-n-94th-pl",
-  "scottsdale-10275-e-sweetwater-ave",
-  "scottsdale-8201-e-sheridan-st",
-  "mesa-7553-e-dulciana-cir",
-  "gilbert-4137-e-washington-ct",
-  "gilbert-3950-e-turley-st",
-  "chandler-2400-e-binner-dr",
-  "chandler-764-e-sheffield-ave",
-  "gilbert-6580-s-tanina-st",
-  "gilbert-3788-e-santa-fe-ln",
-  "gilbert-4165-e-thunderheart-trl",
-  "gilbert-2925-e-superstition-dr",
-  "gilbert-1162-e-euclid-ave",
-  "chandler-2524-e-honeysuckle-pl",
-  "chandler-2348-e-palm-beach-dr",
-  "chandler-1221-w-whitten-st",
-  "chandler-4674-w-harrison-st",
-  "chandler-856-w-rockrose-way",
-  "mesa-9360-east-nopal-avenue",
-  "gilbert-2530-e-camellia-dr",
-  "mesa-3623-s-hassett",
-  "chandler-2348-e-palm-beach-dr-2"
+  "ahwatukee-16641-s-43rd-pl",
+  "scottsdale-20704-n-90th-pl-1052",
+  "scottsdale-13454-n-103rd-st",
+  "scottsdale-5410-n-78th-way",
+  "scottsdale-8020-e-thomas-rd",
+  "scottsdale-7940-e-camelback-rd",
+  "scottsdale-4630-n-68th-st-242",
+  "gilbert-1628-e-canyon-creek-dr",
+  "chandler-1535-w-marlin-dr",
+  "chandler-1103-s-cheri-lynn-dr",
+  "tempe-119-e-riviera-dr",
+  "tempe-3820-s-grandview-ave"
  ],
  "wrote": true
 }
