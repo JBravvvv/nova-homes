@@ -1,12 +1,7 @@
 {
- "ran_at": "2026-12-10T10:25:27Z",
+ "ran_at": "2026-12-11T05:53:50Z",
  "sources": {
   "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -16,9 +11,14 @@
    "found": 8,
    "error": null
   },
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "Progress Residential": {
    "ok": true,
-   "found": 17,
+   "found": 22,
    "error": null
   },
   "AMH": {
@@ -26,16 +26,16 @@
    "found": 37,
    "error": null
   },
-  "Rentable": {
-   "ok": true,
-   "found": 78,
-   "error": null
-  },
   "AppFolio": {
    "ok": true,
-   "found": 200,
+   "found": 198,
    "error": null,
    "note": "21 manager sites; 0 failed"
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 86,
+   "error": null
   },
   "Zumper": {
    "ok": false,
@@ -44,20 +44,20 @@
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 1,
+   "found": 0,
    "error": null,
    "note": "10 in-area homes in sitemap, 8 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1986,
+   "found": 2066,
    "error": null
   },
   "Craigslist": {
    "ok": true,
-   "found": 5,
+   "found": 7,
    "error": null,
-   "note": "189 new postings seen, 15 detail pages fetched"
+   "note": "195 new postings seen, 15 detail pages fetched"
   },
   "Realtor.com": {
    "ok": false,
@@ -75,40 +75,59 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2332,
+ "candidates": 2424,
  "dropped": {
-  "in_homes": 1536,
-  "bad": 47,
-  "merged": 0,
-  "under_floor": 737
+  "in_homes": 1594,
+  "bad": 46,
+  "merged": 1,
+  "under_floor": 752
  },
- "new": 12,
+ "new": 31,
  "verified": {
-  "confirmed": 1867,
-  "not_seen": 953,
-  "unchanged": 1510,
-  "gone": 15,
-  "back": 3
+  "confirmed": 1945,
+  "not_seen": 982,
+  "unchanged": 1406,
+  "gone": 0,
+  "back": 6
  },
  "updated": {
-  "photos": 4,
-  "rent": 28,
-  "available": 5
+  "photos": 22,
+  "rent": 29,
+  "available": 7
  },
- "homes_total": 5388,
+ "homes_total": 5419,
  "added": [
-  "ahwatukee-16641-s-43rd-pl",
-  "scottsdale-20704-n-90th-pl-1052",
-  "scottsdale-13454-n-103rd-st",
-  "scottsdale-5410-n-78th-way",
-  "scottsdale-8020-e-thomas-rd",
-  "scottsdale-7940-e-camelback-rd",
-  "scottsdale-4630-n-68th-st-242",
-  "gilbert-1628-e-canyon-creek-dr",
-  "chandler-1535-w-marlin-dr",
-  "chandler-1103-s-cheri-lynn-dr",
-  "tempe-119-e-riviera-dr",
-  "tempe-3820-s-grandview-ave"
+  "pv-5553-e-stella-ln",
+  "arcadia-4236-n-27th-st-25",
+  "ahwatukee-4519-e-verbena-dr",
+  "scottsdale-16801-n-94th-st-2062",
+  "scottsdale-20750-n-87th-st-1123",
+  "scottsdale-19475-n-grayhawk-dr-1057",
+  "scottsdale-4901-e-kelton-ln-1033",
+  "scottsdale-20802-n-grayhawk-dr-1166",
+  "scottsdale-19550-n-grayhawk-dr-1063",
+  "scottsdale-19355-n-73rd-way",
+  "scottsdale-19777-n-76th-st-3155",
+  "scottsdale-9617-e-camino-del-santo",
+  "scottsdale-8700-e-mountain-view-rd-1102",
+  "scottsdale-7966-e-cholla-st",
+  "scottsdale-8180-e-shea-blvd-1052",
+  "scottsdale-11011-n-92nd-st-2077",
+  "scottsdale-8700-e-mountain-view-rd-1081",
+  "scottsdale-7009-e-acoma-dr-1119",
+  "scottsdale-6701-n-scottsdale-rd-39",
+  "scottsdale-6565-e-thomas-rd-unit-j1063",
+  "mesa-6211-e-colby-st",
+  "mesa-1414-n-robin-ln",
+  "mesa-2101-s-yellow-wood-60",
+  "gilbert-3850-e-harrison-st",
+  "gilbert-1824-e-hampton-ln-101",
+  "chandler-1631-e-carla-vista-dr",
+  "chandler-955-e-knox-rd-153",
+  "chandler-3855-s-mcqueen-rd-84",
+  "chandler-1171-s-tumbleweed",
+  "tempe-1959-e-rice-dr",
+  "gilbert-4081-e-santa-fe-ln"
  ],
  "wrote": true
 }
