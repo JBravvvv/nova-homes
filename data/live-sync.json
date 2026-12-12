@@ -1,24 +1,24 @@
 {
- "ran_at": "2026-12-11T23:32:06Z",
+ "ran_at": "2026-12-12T14:49:06Z",
  "sources": {
   "Zillow": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "Invitation Homes": {
+   "ok": true,
+   "found": 10,
+   "error": null
+  },
   "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "Invitation Homes": {
-   "ok": true,
-   "found": 9,
-   "error": null
-  },
   "Progress Residential": {
    "ok": true,
-   "found": 20,
+   "found": 26,
    "error": null
   },
   "AMH": {
@@ -28,13 +28,13 @@
   },
   "AppFolio": {
    "ok": true,
-   "found": 192,
+   "found": 193,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
   "Rentable": {
    "ok": true,
-   "found": 82,
+   "found": 80,
    "error": null
   },
   "Zumper": {
@@ -46,17 +46,17 @@
    "ok": true,
    "found": 7,
    "error": null,
-   "note": "196 new postings seen, 15 detail pages fetched"
+   "note": "190 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 1,
+   "found": 0,
    "error": null,
-   "note": "15 in-area homes in sitemap, 11 not yet in homes.json"
+   "note": "14 in-area homes in sitemap, 10 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 2066,
+   "found": 2058,
    "error": null
   },
   "Realtor.com": {
@@ -75,38 +75,41 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2415,
+ "candidates": 2412,
  "dropped": {
-  "in_homes": 1599,
+  "in_homes": 1586,
   "bad": 46,
   "merged": 0,
-  "under_floor": 760
+  "under_floor": 767
  },
- "new": 10,
+ "new": 13,
  "verified": {
-  "confirmed": 1961,
-  "not_seen": 978,
-  "unchanged": 1427,
-  "gone": 397,
-  "back": 2
+  "confirmed": 1939,
+  "not_seen": 626,
+  "unchanged": 1414,
+  "gone": 47,
+  "back": 0
  },
  "updated": {
-  "photos": 12,
-  "rent": 22,
-  "available": 4
+  "photos": 4,
+  "rent": 7,
+  "available": 6
  },
- "homes_total": 5429,
+ "homes_total": 5442,
  "added": [
-  "scottsdale-8320-e-san-bernardo-dr",
-  "scottsdale-5249-e-thunderbird-rd",
-  "scottsdale-5100-n-miller-rd",
-  "mesa-10047-e-lakeview-ave",
-  "gilbert-153-s-garnet-rd",
-  "gilbert-3354-s-colt-dr",
-  "chandler-488-s-soho-ln",
-  "gilbert-4202-e-jasper-drive",
-  "scottsdale-7713-e-mckinley-st",
-  "gilbert-1111-e-washington-ave"
+  "ahwatukee-16651-s-13th-st",
+  "scottsdale-9736-e-ironwood-dr",
+  "scottsdale-4287-n-miller-rd",
+  "scottsdale-5085-n-granite-reef-rd",
+  "mesa-6044-e-sayan-cir",
+  "gilbert-1035-s-storment-ln",
+  "mesa-9622-e-monte-ave",
+  "gilbert-1517-e-black-diamond-dr",
+  "gilbert-2588-s-betty-st",
+  "chandler-2685-e-longhorn-pl",
+  "chandler-1772-w-havasu-ct",
+  "tempe-1138-e-alameda-dr",
+  "mesa-1367-s-country-club-dr-1265"
  ],
  "wrote": true
 }
