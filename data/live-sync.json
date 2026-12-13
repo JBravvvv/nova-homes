@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-13T06:26:27Z",
+ "ran_at": "2026-12-13T23:48:43Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,17 +18,12 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 23,
+   "found": 25,
    "error": null
   },
   "AMH": {
    "ok": true,
    "found": 39,
-   "error": null
-  },
-  "Rentable": {
-   "ok": true,
-   "found": 85,
    "error": null
   },
   "AppFolio": {
@@ -37,6 +32,11 @@
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
+  "Rentable": {
+   "ok": true,
+   "found": 74,
+   "error": null
+  },
   "Zumper": {
    "ok": false,
    "found": 0,
@@ -44,19 +44,19 @@
   },
   "Craigslist": {
    "ok": true,
-   "found": 6,
+   "found": 8,
    "error": null,
-   "note": "194 new postings seen, 15 detail pages fetched"
+   "note": "184 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
    "found": 0,
    "error": null,
-   "note": "14 in-area homes in sitemap, 10 not yet in homes.json"
+   "note": "14 in-area homes in sitemap, 11 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 2017,
+   "found": 2019,
    "error": null
   },
   "Realtor.com": {
@@ -75,32 +75,30 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2375,
+ "candidates": 2370,
  "dropped": {
-  "in_homes": 1577,
+  "in_homes": 1573,
   "bad": 46,
   "merged": 0,
-  "under_floor": 748
+  "under_floor": 749
  },
- "new": 4,
+ "new": 2,
  "verified": {
-  "confirmed": 1922,
-  "not_seen": 606,
-  "unchanged": 1417,
-  "gone": 0,
-  "back": 0
+  "confirmed": 1918,
+  "not_seen": 603,
+  "unchanged": 1430,
+  "gone": 28,
+  "back": 2
  },
  "updated": {
-  "photos": 3,
-  "rent": 12,
-  "available": 1
+  "photos": 0,
+  "rent": 10,
+  "available": 0
  },
- "homes_total": 5446,
+ "homes_total": 5448,
  "added": [
-  "pv-6945-e-cochise-rd-111",
-  "mesa-847-w-juanita-ave",
-  "chandler-6333-s-neuman-pl",
-  "arcadia-5001-e-mitchell-dr"
+  "arcadia-6125-n-28th-pl",
+  "mesa-601-n-piedra"
  ],
  "wrote": true
 }
