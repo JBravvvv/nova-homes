@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-12T14:49:06Z",
+ "ran_at": "2026-12-13T06:26:27Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,24 +18,24 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 26,
+   "found": 23,
    "error": null
   },
   "AMH": {
    "ok": true,
-   "found": 38,
+   "found": 39,
+   "error": null
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 85,
    "error": null
   },
   "AppFolio": {
    "ok": true,
-   "found": 193,
+   "found": 195,
    "error": null,
    "note": "21 manager sites; 0 failed"
-  },
-  "Rentable": {
-   "ok": true,
-   "found": 80,
-   "error": null
   },
   "Zumper": {
    "ok": false,
@@ -44,9 +44,9 @@
   },
   "Craigslist": {
    "ok": true,
-   "found": 7,
+   "found": 6,
    "error": null,
-   "note": "190 new postings seen, 15 detail pages fetched"
+   "note": "194 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
@@ -56,7 +56,7 @@
   },
   "Redfin": {
    "ok": true,
-   "found": 2058,
+   "found": 2017,
    "error": null
   },
   "Realtor.com": {
@@ -75,41 +75,32 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2412,
+ "candidates": 2375,
  "dropped": {
-  "in_homes": 1586,
+  "in_homes": 1577,
   "bad": 46,
   "merged": 0,
-  "under_floor": 767
+  "under_floor": 748
  },
- "new": 13,
+ "new": 4,
  "verified": {
-  "confirmed": 1939,
-  "not_seen": 626,
-  "unchanged": 1414,
-  "gone": 47,
+  "confirmed": 1922,
+  "not_seen": 606,
+  "unchanged": 1417,
+  "gone": 0,
   "back": 0
  },
  "updated": {
-  "photos": 4,
-  "rent": 7,
-  "available": 6
+  "photos": 3,
+  "rent": 12,
+  "available": 1
  },
- "homes_total": 5442,
+ "homes_total": 5446,
  "added": [
-  "ahwatukee-16651-s-13th-st",
-  "scottsdale-9736-e-ironwood-dr",
-  "scottsdale-4287-n-miller-rd",
-  "scottsdale-5085-n-granite-reef-rd",
-  "mesa-6044-e-sayan-cir",
-  "gilbert-1035-s-storment-ln",
-  "mesa-9622-e-monte-ave",
-  "gilbert-1517-e-black-diamond-dr",
-  "gilbert-2588-s-betty-st",
-  "chandler-2685-e-longhorn-pl",
-  "chandler-1772-w-havasu-ct",
-  "tempe-1138-e-alameda-dr",
-  "mesa-1367-s-country-club-dr-1265"
+  "pv-6945-e-cochise-rd-111",
+  "mesa-847-w-juanita-ave",
+  "chandler-6333-s-neuman-pl",
+  "arcadia-5001-e-mitchell-dr"
  ],
  "wrote": true
 }
