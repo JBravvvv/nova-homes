@@ -1,20 +1,20 @@
 {
- "ran_at": "2026-12-13T23:48:43Z",
+ "ran_at": "2026-12-14T14:06:54Z",
  "sources": {
   "Zillow": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "Invitation Homes": {
-   "ok": true,
-   "found": 10,
-   "error": null
-  },
   "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Invitation Homes": {
+   "ok": true,
+   "found": 9,
+   "error": null
   },
   "Progress Residential": {
    "ok": true,
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 74,
+   "found": 81,
    "error": null
   },
   "Zumper": {
@@ -44,19 +44,19 @@
   },
   "Craigslist": {
    "ok": true,
-   "found": 8,
+   "found": 7,
    "error": null,
-   "note": "184 new postings seen, 15 detail pages fetched"
+   "note": "183 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 0,
+   "found": 2,
    "error": null,
-   "note": "14 in-area homes in sitemap, 11 not yet in homes.json"
+   "note": "13 in-area homes in sitemap, 10 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 2019,
+   "found": 2003,
    "error": null
   },
   "Realtor.com": {
@@ -75,30 +75,32 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2370,
+ "candidates": 2361,
  "dropped": {
-  "in_homes": 1573,
+  "in_homes": 1562,
   "bad": 46,
   "merged": 0,
   "under_floor": 749
  },
- "new": 2,
+ "new": 4,
  "verified": {
-  "confirmed": 1918,
-  "not_seen": 603,
-  "unchanged": 1430,
-  "gone": 28,
-  "back": 2
+  "confirmed": 1900,
+  "not_seen": 601,
+  "unchanged": 1427,
+  "gone": 20,
+  "back": 3
  },
  "updated": {
-  "photos": 0,
-  "rent": 10,
-  "available": 0
+  "photos": 1,
+  "rent": 16,
+  "available": 3
  },
- "homes_total": 5448,
+ "homes_total": 5452,
  "added": [
-  "arcadia-6125-n-28th-pl",
-  "mesa-601-n-piedra"
+  "scottsdale-3126-n-70th-st-unit-7",
+  "chandler-4455-e-peach-tree-dr",
+  "chandler-900-s-94th-st-1190",
+  "tempe-3504-s-oak-st"
  ],
  "wrote": true
 }
