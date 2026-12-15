@@ -1,41 +1,42 @@
 {
- "ran_at": "2026-12-14T14:06:54Z",
+ "ran_at": "2026-12-15T11:27:29Z",
  "sources": {
-  "Zillow": {
+  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "Trulia": {
+  "Zillow": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "Invitation Homes": {
    "ok": true,
-   "found": 9,
+   "found": 8,
    "error": null
   },
   "Progress Residential": {
    "ok": true,
-   "found": 25,
+   "found": 20,
    "error": null
   },
   "AMH": {
    "ok": true,
-   "found": 39,
+   "found": 38,
    "error": null
   },
   "AppFolio": {
    "ok": true,
-   "found": 195,
+   "found": 192,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Rentable": {
+  "Tricon Residential": {
    "ok": true,
-   "found": 81,
-   "error": null
+   "found": 2,
+   "error": null,
+   "note": "13 in-area homes in sitemap, 11 not yet in homes.json"
   },
   "Zumper": {
    "ok": false,
@@ -44,19 +45,18 @@
   },
   "Craigslist": {
    "ok": true,
-   "found": 7,
+   "found": 8,
    "error": null,
-   "note": "183 new postings seen, 15 detail pages fetched"
-  },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 2,
-   "error": null,
-   "note": "13 in-area homes in sitemap, 10 not yet in homes.json"
+   "note": "172 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 2003,
+   "found": 1995,
+   "error": null
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 96,
    "error": null
   },
   "Realtor.com": {
@@ -75,32 +75,47 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2361,
+ "candidates": 2359,
  "dropped": {
-  "in_homes": 1562,
-  "bad": 46,
+  "in_homes": 1542,
+  "bad": 47,
   "merged": 0,
-  "under_floor": 749
+  "under_floor": 751
  },
- "new": 4,
+ "new": 19,
  "verified": {
-  "confirmed": 1900,
-  "not_seen": 601,
-  "unchanged": 1427,
-  "gone": 20,
+  "confirmed": 1866,
+  "not_seen": 624,
+  "unchanged": 1425,
+  "gone": 17,
   "back": 3
  },
  "updated": {
-  "photos": 1,
-  "rent": 16,
-  "available": 3
+  "photos": 9,
+  "rent": 32,
+  "available": 9
  },
- "homes_total": 5452,
+ "homes_total": 5471,
  "added": [
-  "scottsdale-3126-n-70th-st-unit-7",
-  "chandler-4455-e-peach-tree-dr",
-  "chandler-900-s-94th-st-1190",
-  "tempe-3504-s-oak-st"
+  "scottsdale-9705-e-mountain-view-rd-1175",
+  "scottsdale-7350-n-via-paseo-del-sur-unit-p105",
+  "scottsdale-7400-e-gainey-club-dr-114",
+  "scottsdale-8180-e-shea-blvd-1006",
+  "scottsdale-8131-e-glenrosa-ave",
+  "scottsdale-7436-e-chaparral-rd-unit-261b",
+  "scottsdale-8122-e-cypress-st",
+  "tempe-2427-e-modesto-ln",
+  "mesa-5216-e-florian-ave",
+  "mesa-10226-e-capri-ave",
+  "mesa-668-leisure-world",
+  "mesa-379-leisure-world",
+  "gilbert-534-s-pueblo-st",
+  "chandler-2001-n-longmore-st",
+  "gilbert-1806-s-racine-ln",
+  "gilbert-3526-e-eleana-ln",
+  "chandler-1200-e-mulberry-dr",
+  "chandler-4077-s-sabrina-dr-63",
+  "gilbert-738-s-colonial-st"
  ],
  "wrote": true
 }
