@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-17T13:06:14Z",
+ "ran_at": "2026-12-17T19:00:55Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -11,14 +11,14 @@
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "Progress Residential": {
+   "ok": true,
+   "found": 24,
+   "error": null
+  },
   "Invitation Homes": {
    "ok": true,
    "found": 8,
-   "error": null
-  },
-  "Progress Residential": {
-   "ok": true,
-   "found": 23,
    "error": null
   },
   "AMH": {
@@ -28,35 +28,35 @@
   },
   "AppFolio": {
    "ok": true,
-   "found": 192,
+   "found": 190,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Rentable": {
+  "Tricon Residential": {
    "ok": true,
-   "found": 105,
-   "error": null
+   "found": 0,
+   "error": null,
+   "note": "10 in-area homes in sitemap, 8 not yet in homes.json"
   },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Tricon Residential": {
+  "Rentable": {
    "ok": true,
-   "found": 4,
-   "error": null,
-   "note": "10 in-area homes in sitemap, 8 not yet in homes.json"
+   "found": 106,
+   "error": null
   },
   "Craigslist": {
    "ok": true,
    "found": 10,
    "error": null,
-   "note": "171 new postings seen, 15 detail pages fetched"
+   "note": "174 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 1815,
+   "found": 1799,
    "error": null
   },
   "Realtor.com": {
@@ -75,37 +75,30 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2196,
+ "candidates": 2176,
  "dropped": {
-  "in_homes": 1415,
-  "bad": 28,
+  "in_homes": 1400,
+  "bad": 27,
   "merged": 0,
-  "under_floor": 744
+  "under_floor": 747
  },
- "new": 9,
+ "new": 2,
  "verified": {
-  "confirmed": 1739,
-  "not_seen": 630,
-  "unchanged": 1548,
+  "confirmed": 1714,
+  "not_seen": 629,
+  "unchanged": 1584,
   "gone": 0,
-  "back": 0
+  "back": 1
  },
  "updated": {
-  "photos": 5,
+  "photos": 7,
   "rent": 7,
-  "available": 1
+  "available": 3
  },
- "homes_total": 5530,
+ "homes_total": 5532,
  "added": [
-  "arcadia-4049-e-campbell-ave",
-  "scottsdale-7318-e-palo-verde-dr-12",
-  "scottsdale-4601-n-73rd-st-7",
-  "scottsdale-7801-e-roosevelt-st-unit-labs",
-  "scottsdale-4800-n-68th-st-116",
-  "mesa-1265-s-aaron-279",
-  "tempe-3822-s-dorsey-ln",
-  "tempe-3922-s-alder-dr",
-  "tempe-419-e-ellis-dr"
+  "scottsdale-20750-n-87th-st-1026",
+  "scottsdale-19777-n-76th-st-2315"
  ],
  "wrote": true
 }
