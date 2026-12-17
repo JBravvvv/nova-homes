@@ -1,7 +1,12 @@
 {
- "ran_at": "2026-12-17T05:53:07Z",
+ "ran_at": "2026-12-17T13:06:14Z",
  "sources": {
   "Zillow": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -10,11 +15,6 @@
    "ok": true,
    "found": 8,
    "error": null
-  },
-  "Trulia": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "Progress Residential": {
    "ok": true,
@@ -26,37 +26,37 @@
    "found": 39,
    "error": null
   },
-  "Rentable": {
-   "ok": true,
-   "found": 113,
-   "error": null
-  },
   "AppFolio": {
    "ok": true,
    "found": 192,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
+  "Rentable": {
+   "ok": true,
+   "found": 105,
+   "error": null
+  },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 4,
+   "error": null,
+   "note": "10 in-area homes in sitemap, 8 not yet in homes.json"
+  },
   "Craigslist": {
    "ok": true,
    "found": 10,
    "error": null,
-   "note": "172 new postings seen, 15 detail pages fetched"
-  },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 0,
-   "error": null,
-   "note": "10 in-area homes in sitemap, 8 not yet in homes.json"
+   "note": "171 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 1897,
+   "found": 1815,
    "error": null
   },
   "Realtor.com": {
@@ -75,39 +75,37 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2282,
+ "candidates": 2196,
  "dropped": {
-  "in_homes": 1462,
-  "bad": 46,
+  "in_homes": 1415,
+  "bad": 28,
   "merged": 0,
-  "under_floor": 763
+  "under_floor": 744
  },
- "new": 11,
+ "new": 9,
  "verified": {
-  "confirmed": 1798,
-  "not_seen": 651,
-  "unchanged": 1471,
-  "gone": 14,
+  "confirmed": 1739,
+  "not_seen": 630,
+  "unchanged": 1548,
+  "gone": 0,
   "back": 0
  },
  "updated": {
-  "photos": 9,
-  "rent": 5,
-  "available": 5
+  "photos": 5,
+  "rent": 7,
+  "available": 1
  },
- "homes_total": 5521,
+ "homes_total": 5530,
  "added": [
-  "arcadia-4615-n-22nd-st-103",
-  "arcadia-4236-n-27th-st-22",
-  "ahwatukee-2833-e-glenhaven-dr",
-  "scottsdale-27000-n-alma-school-pkwy-1029",
-  "scottsdale-11515-n-91st-st-261",
-  "scottsdale-7245-e-garfield-st",
-  "chandler-155-n-lakeview-blvd-217",
-  "chandler-3855-s-mcqueen-rd-63",
-  "chandler-4077-s-sabrina-dr-128",
-  "chandler-4100-s-pinelake-way-132",
-  "scottsdale-7245-e-garfield-st-2"
+  "arcadia-4049-e-campbell-ave",
+  "scottsdale-7318-e-palo-verde-dr-12",
+  "scottsdale-4601-n-73rd-st-7",
+  "scottsdale-7801-e-roosevelt-st-unit-labs",
+  "scottsdale-4800-n-68th-st-116",
+  "mesa-1265-s-aaron-279",
+  "tempe-3822-s-dorsey-ln",
+  "tempe-3922-s-alder-dr",
+  "tempe-419-e-ellis-dr"
  ],
  "wrote": true
 }
