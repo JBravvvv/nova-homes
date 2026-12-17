@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-17T19:00:55Z",
+ "ran_at": "2026-12-17T23:38:39Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -11,14 +11,14 @@
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "Progress Residential": {
-   "ok": true,
-   "found": 24,
-   "error": null
-  },
   "Invitation Homes": {
    "ok": true,
-   "found": 8,
+   "found": 9,
+   "error": null
+  },
+  "Progress Residential": {
+   "ok": true,
+   "found": 25,
    "error": null
   },
   "AMH": {
@@ -28,9 +28,19 @@
   },
   "AppFolio": {
    "ok": true,
-   "found": 190,
+   "found": 191,
    "error": null,
    "note": "21 manager sites; 0 failed"
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 100,
+   "error": null
+  },
+  "Zumper": {
+   "ok": false,
+   "found": 0,
+   "error": "RuntimeError: no __PRELOADED_STATE__"
   },
   "Tricon Residential": {
    "ok": true,
@@ -38,25 +48,15 @@
    "error": null,
    "note": "10 in-area homes in sitemap, 8 not yet in homes.json"
   },
-  "Zumper": {
-   "ok": false,
-   "found": 0,
-   "error": "RuntimeError: no __PRELOADED_STATE__"
-  },
-  "Rentable": {
-   "ok": true,
-   "found": 106,
-   "error": null
-  },
   "Craigslist": {
    "ok": true,
-   "found": 10,
+   "found": 11,
    "error": null,
-   "note": "174 new postings seen, 15 detail pages fetched"
+   "note": "175 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 1799,
+   "found": 1775,
    "error": null
   },
   "Realtor.com": {
@@ -75,30 +75,35 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2176,
+ "candidates": 2150,
  "dropped": {
-  "in_homes": 1400,
-  "bad": 27,
-  "merged": 0,
-  "under_floor": 747
+  "in_homes": 1362,
+  "bad": 25,
+  "merged": 1,
+  "under_floor": 755
  },
- "new": 2,
+ "new": 7,
  "verified": {
-  "confirmed": 1714,
-  "not_seen": 629,
-  "unchanged": 1584,
-  "gone": 0,
-  "back": 1
+  "confirmed": 1683,
+  "not_seen": 627,
+  "unchanged": 1622,
+  "gone": 63,
+  "back": 3
  },
  "updated": {
-  "photos": 7,
-  "rent": 7,
-  "available": 3
+  "photos": 3,
+  "rent": 15,
+  "available": 0
  },
- "homes_total": 5532,
+ "homes_total": 5539,
  "added": [
-  "scottsdale-20750-n-87th-st-1026",
-  "scottsdale-19777-n-76th-st-2315"
+  "scottsdale-10332-e-star-of-the-desert-dr",
+  "scottsdale-20750-n-87th-st-2014",
+  "scottsdale-13300-e-via-linda-1061",
+  "scottsdale-1405-n-granite-reef-rd-unit-1003a",
+  "mesa-7302-e-drummer-ave",
+  "mesa-720-s-edgewater-dr",
+  "chandler-2316-e-peach-tree-dr"
  ],
  "wrote": true
 }
