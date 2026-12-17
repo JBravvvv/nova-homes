@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-16T17:14:58Z",
+ "ran_at": "2026-12-17T00:05:34Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -8,7 +8,7 @@
   },
   "Invitation Homes": {
    "ok": true,
-   "found": 9,
+   "found": 8,
    "error": null
   },
   "Trulia": {
@@ -18,7 +18,7 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 21,
+   "found": 25,
    "error": null
   },
   "AMH": {
@@ -26,16 +26,16 @@
    "found": 39,
    "error": null
   },
-  "Rentable": {
-   "ok": true,
-   "found": 104,
-   "error": null
-  },
   "AppFolio": {
    "ok": true,
-   "found": 194,
+   "found": 192,
    "error": null,
    "note": "21 manager sites; 0 failed"
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 100,
+   "error": null
   },
   "Zumper": {
    "ok": false,
@@ -46,17 +46,17 @@
    "ok": true,
    "found": 10,
    "error": null,
-   "note": "169 new postings seen, 15 detail pages fetched"
+   "note": "172 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 0,
+   "found": 2,
    "error": null,
-   "note": "12 in-area homes in sitemap, 9 not yet in homes.json"
+   "note": "10 in-area homes in sitemap, 8 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 2010,
+   "found": 1954,
    "error": null
   },
   "Realtor.com": {
@@ -75,39 +75,38 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2387,
+ "candidates": 2330,
  "dropped": {
-  "in_homes": 1567,
-  "bad": 48,
+  "in_homes": 1507,
+  "bad": 47,
   "merged": 0,
-  "under_floor": 761
+  "under_floor": 766
  },
- "new": 11,
+ "new": 10,
  "verified": {
-  "confirmed": 1904,
-  "not_seen": 620,
-  "unchanged": 1415,
-  "gone": 42,
-  "back": 4
+  "confirmed": 1844,
+  "not_seen": 654,
+  "unchanged": 1412,
+  "gone": 0,
+  "back": 2
  },
  "updated": {
-  "photos": 10,
+  "photos": 3,
   "rent": 14,
-  "available": 2
+  "available": 3
  },
- "homes_total": 5500,
+ "homes_total": 5510,
  "added": [
-  "arcadia-1701-e-colter-st-130",
-  "arcadia-5010-n-34th-st-3",
-  "scottsdale-9070-e-gary-rd-unit-1639825p",
-  "gilbert-426-n-citrus-ln",
-  "mesa-10136-e-southern-ave-1044",
-  "mesa-2534-s-rowen",
-  "mesa-1145-s-rowen-101",
-  "gilbert-4151-e-sheffield-ave",
-  "gilbert-5659-s-parkcrest-st",
-  "chandler-3093-e-san-carlos-pl",
-  "tempe-1873-e-chilton-dr"
+  "scottsdale-11333-n-92nd-st-unit-1639776p",
+  "scottsdale-11515-n-91st-st-161",
+  "scottsdale-4351-n-miller-rd",
+  "scottsdale-4024-n-parkway-ave",
+  "scottsdale-2500-n-hayden-rd-22",
+  "scottsdale-7021-e-earll-dr-215",
+  "mesa-7346-e-greenway-st",
+  "tempe-220-e-woodman-dr",
+  "ahwatukee-2421-e-silverwood-dr",
+  "tempe-220-e-woodman-dr-2"
  ],
  "wrote": true
 }
