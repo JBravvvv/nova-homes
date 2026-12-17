@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-17T00:05:34Z",
+ "ran_at": "2026-12-17T05:53:07Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,7 +18,7 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 25,
+   "found": 23,
    "error": null
   },
   "AMH": {
@@ -26,16 +26,16 @@
    "found": 39,
    "error": null
   },
+  "Rentable": {
+   "ok": true,
+   "found": 113,
+   "error": null
+  },
   "AppFolio": {
    "ok": true,
    "found": 192,
    "error": null,
    "note": "21 manager sites; 0 failed"
-  },
-  "Rentable": {
-   "ok": true,
-   "found": 100,
-   "error": null
   },
   "Zumper": {
    "ok": false,
@@ -50,13 +50,13 @@
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 2,
+   "found": 0,
    "error": null,
    "note": "10 in-area homes in sitemap, 8 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1954,
+   "found": 1897,
    "error": null
   },
   "Realtor.com": {
@@ -75,38 +75,39 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2330,
+ "candidates": 2282,
  "dropped": {
-  "in_homes": 1507,
-  "bad": 47,
+  "in_homes": 1462,
+  "bad": 46,
   "merged": 0,
-  "under_floor": 766
+  "under_floor": 763
  },
- "new": 10,
+ "new": 11,
  "verified": {
-  "confirmed": 1844,
-  "not_seen": 654,
-  "unchanged": 1412,
-  "gone": 0,
-  "back": 2
+  "confirmed": 1798,
+  "not_seen": 651,
+  "unchanged": 1471,
+  "gone": 14,
+  "back": 0
  },
  "updated": {
-  "photos": 3,
-  "rent": 14,
-  "available": 3
+  "photos": 9,
+  "rent": 5,
+  "available": 5
  },
- "homes_total": 5510,
+ "homes_total": 5521,
  "added": [
-  "scottsdale-11333-n-92nd-st-unit-1639776p",
-  "scottsdale-11515-n-91st-st-161",
-  "scottsdale-4351-n-miller-rd",
-  "scottsdale-4024-n-parkway-ave",
-  "scottsdale-2500-n-hayden-rd-22",
-  "scottsdale-7021-e-earll-dr-215",
-  "mesa-7346-e-greenway-st",
-  "tempe-220-e-woodman-dr",
-  "ahwatukee-2421-e-silverwood-dr",
-  "tempe-220-e-woodman-dr-2"
+  "arcadia-4615-n-22nd-st-103",
+  "arcadia-4236-n-27th-st-22",
+  "ahwatukee-2833-e-glenhaven-dr",
+  "scottsdale-27000-n-alma-school-pkwy-1029",
+  "scottsdale-11515-n-91st-st-261",
+  "scottsdale-7245-e-garfield-st",
+  "chandler-155-n-lakeview-blvd-217",
+  "chandler-3855-s-mcqueen-rd-63",
+  "chandler-4077-s-sabrina-dr-128",
+  "chandler-4100-s-pinelake-way-132",
+  "scottsdale-7245-e-garfield-st-2"
  ],
  "wrote": true
 }
