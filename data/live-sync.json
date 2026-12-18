@@ -1,12 +1,12 @@
 {
- "ran_at": "2026-12-18T18:55:51Z",
+ "ran_at": "2026-12-18T23:43:33Z",
  "sources": {
-  "Zillow": {
+  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "Trulia": {
+  "Zillow": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -26,16 +26,16 @@
    "found": 42,
    "error": null
   },
-  "Rentable": {
-   "ok": true,
-   "found": 103,
-   "error": null
-  },
   "AppFolio": {
    "ok": true,
-   "found": 190,
+   "found": 185,
    "error": null,
    "note": "21 manager sites; 0 failed"
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 108,
+   "error": null
   },
   "Zumper": {
    "ok": false,
@@ -46,17 +46,17 @@
    "ok": true,
    "found": 10,
    "error": null,
-   "note": "178 new postings seen, 15 detail pages fetched"
+   "note": "177 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
    "found": 0,
    "error": null,
-   "note": "16 in-area homes in sitemap, 11 not yet in homes.json"
+   "note": "13 in-area homes in sitemap, 8 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1718,
+   "found": 1642,
    "error": null
   },
   "Realtor.com": {
@@ -75,33 +75,32 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2097,
+ "candidates": 2021,
  "dropped": {
-  "in_homes": 1312,
-  "bad": 17,
-  "merged": 2,
-  "under_floor": 761
+  "in_homes": 1251,
+  "bad": 15,
+  "merged": 0,
+  "under_floor": 751
  },
- "new": 5,
+ "new": 4,
  "verified": {
-  "confirmed": 1605,
-  "not_seen": 790,
-  "unchanged": 1500,
+  "confirmed": 1531,
+  "not_seen": 788,
+  "unchanged": 1584,
   "gone": 0,
-  "back": 1
+  "back": 3
  },
  "updated": {
-  "photos": 2,
-  "rent": 10,
-  "available": 6
+  "photos": 10,
+  "rent": 6,
+  "available": 2
  },
- "homes_total": 5559,
+ "homes_total": 5563,
  "added": [
-  "mesa-1508-n-banning",
-  "mesa-2834-s-extension-rd-2080",
-  "gilbert-3344-e-wildhorse-dr",
-  "chandler-1255-n-arizona-ave-1240",
-  "gilbert-628-w-harbor-drive"
+  "scottsdale-16510-n-92nd-st-1012",
+  "gilbert-3486-e-betsy-ln",
+  "tempe-1874-e-brentrup-dr",
+  "mesa-1508-w-capri-ave"
  ],
  "wrote": true
 }
