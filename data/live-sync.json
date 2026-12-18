@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-18T12:46:40Z",
+ "ran_at": "2026-12-18T18:55:51Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,12 +18,17 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 26,
+   "found": 25,
    "error": null
   },
   "AMH": {
    "ok": true,
-   "found": 39,
+   "found": 42,
+   "error": null
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 103,
    "error": null
   },
   "AppFolio": {
@@ -32,31 +37,26 @@
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Rentable": {
-   "ok": true,
-   "found": 102,
-   "error": null
-  },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 0,
-   "error": null,
-   "note": "15 in-area homes in sitemap, 11 not yet in homes.json"
-  },
   "Craigslist": {
    "ok": true,
    "found": 10,
    "error": null,
-   "note": "172 new postings seen, 15 detail pages fetched"
+   "note": "178 new postings seen, 15 detail pages fetched"
+  },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 0,
+   "error": null,
+   "note": "16 in-area homes in sitemap, 11 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1715,
+   "found": 1718,
    "error": null
   },
   "Realtor.com": {
@@ -75,37 +75,33 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2091,
+ "candidates": 2097,
  "dropped": {
   "in_homes": 1312,
   "bad": 17,
-  "merged": 0,
-  "under_floor": 753
+  "merged": 2,
+  "under_floor": 761
  },
- "new": 9,
+ "new": 5,
  "verified": {
   "confirmed": 1605,
   "not_seen": 790,
-  "unchanged": 1490,
+  "unchanged": 1500,
   "gone": 0,
-  "back": 0
+  "back": 1
  },
  "updated": {
-  "photos": 7,
-  "rent": 11,
-  "available": 1
+  "photos": 2,
+  "rent": 10,
+  "available": 6
  },
- "homes_total": 5554,
+ "homes_total": 5559,
  "added": [
-  "scottsdale-8180-e-shea-blvd-1076",
-  "scottsdale-7400-e-gainey-club-dr-231",
-  "scottsdale-7272-e-gainey-ranch-rd-124",
-  "scottsdale-6349-n-78th-st-110",
-  "mesa-3454-n-kashmir-cir",
-  "mesa-8420-e-milagro-cir",
-  "mesa-647-e-millett-ave",
-  "gilbert-1232-w-riviera-dr",
-  "gilbert-2602-e-hickory-st"
+  "mesa-1508-n-banning",
+  "mesa-2834-s-extension-rd-2080",
+  "gilbert-3344-e-wildhorse-dr",
+  "chandler-1255-n-arizona-ave-1240",
+  "gilbert-628-w-harbor-drive"
  ],
  "wrote": true
 }
