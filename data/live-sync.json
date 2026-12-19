@@ -1,29 +1,29 @@
 {
- "ran_at": "2026-12-18T23:43:33Z",
+ "ran_at": "2026-12-19T05:13:26Z",
  "sources": {
-  "Trulia": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "Zillow": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "Invitation Homes": {
-   "ok": true,
-   "found": 9,
-   "error": null
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "Progress Residential": {
    "ok": true,
-   "found": 25,
+   "found": 28,
    "error": null
   },
   "AMH": {
    "ok": true,
    "found": 42,
+   "error": null
+  },
+  "Invitation Homes": {
+   "ok": true,
+   "found": 9,
    "error": null
   },
   "AppFolio": {
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 108,
+   "found": 111,
    "error": null
   },
   "Zumper": {
@@ -46,17 +46,17 @@
    "ok": true,
    "found": 10,
    "error": null,
-   "note": "177 new postings seen, 15 detail pages fetched"
+   "note": "176 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 0,
+   "found": 5,
    "error": null,
-   "note": "13 in-area homes in sitemap, 8 not yet in homes.json"
+   "note": "21 in-area homes in sitemap, 17 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1642,
+   "found": 1639,
    "error": null
   },
   "Realtor.com": {
@@ -75,32 +75,36 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2021,
+ "candidates": 2029,
  "dropped": {
-  "in_homes": 1251,
+  "in_homes": 1243,
   "bad": 15,
   "merged": 0,
-  "under_floor": 751
+  "under_floor": 763
  },
- "new": 4,
+ "new": 8,
  "verified": {
-  "confirmed": 1531,
-  "not_seen": 788,
-  "unchanged": 1584,
-  "gone": 0,
-  "back": 3
+  "confirmed": 1520,
+  "not_seen": 958,
+  "unchanged": 1429,
+  "gone": 190,
+  "back": 0
  },
  "updated": {
-  "photos": 10,
-  "rent": 6,
+  "photos": 6,
+  "rent": 4,
   "available": 2
  },
- "homes_total": 5563,
+ "homes_total": 5571,
  "added": [
-  "scottsdale-16510-n-92nd-st-1012",
-  "gilbert-3486-e-betsy-ln",
-  "tempe-1874-e-brentrup-dr",
-  "mesa-1508-w-capri-ave"
+  "mesa-6009-e-sayan-cir",
+  "mesa-2254-e-university-dr-3",
+  "gilbert-1109-w-laurel-ave",
+  "gilbert-1822-e-chelsea-ln-102",
+  "gilbert-3453-e-alfalfa-dr",
+  "chandler-126-e-gemini-pl",
+  "chandler-126-e-gemini-pl-2",
+  "gilbert-2282-e-tomahawk-dr"
  ],
  "wrote": true
 }
