@@ -1,10 +1,15 @@
 {
- "ran_at": "2026-12-19T12:08:45Z",
+ "ran_at": "2026-12-19T17:06:11Z",
  "sources": {
   "Zillow": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Invitation Homes": {
+   "ok": true,
+   "found": 10,
+   "error": null
   },
   "Trulia": {
    "ok": false,
@@ -14,11 +19,6 @@
   "Progress Residential": {
    "ok": true,
    "found": 27,
-   "error": null
-  },
-  "Invitation Homes": {
-   "ok": true,
-   "found": 10,
    "error": null
   },
   "AMH": {
@@ -32,27 +32,27 @@
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Tricon Residential": {
+  "Rentable": {
    "ok": true,
-   "found": 4,
-   "error": null,
-   "note": "12 in-area homes in sitemap, 8 not yet in homes.json"
+   "found": 104,
+   "error": null
   },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Rentable": {
-   "ok": true,
-   "found": 104,
-   "error": null
-  },
   "Craigslist": {
    "ok": true,
    "found": 10,
    "error": null,
-   "note": "168 new postings seen, 15 detail pages fetched"
+   "note": "169 new postings seen, 15 detail pages fetched"
+  },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 0,
+   "error": null,
+   "note": "19 in-area homes in sitemap, 15 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
@@ -75,31 +75,27 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2024,
+ "candidates": 2020,
  "dropped": {
-  "in_homes": 1247,
+  "in_homes": 1244,
   "bad": 15,
   "merged": 0,
-  "under_floor": 759
+  "under_floor": 761
  },
- "new": 3,
+ "new": 0,
  "verified": {
-  "confirmed": 1528,
-  "not_seen": 765,
-  "unchanged": 1434,
+  "confirmed": 1529,
+  "not_seen": 764,
+  "unchanged": 1437,
   "gone": 0,
-  "back": 2
+  "back": 0
  },
  "updated": {
-  "photos": 4,
-  "rent": 0,
-  "available": 0
+  "photos": 1,
+  "rent": 11,
+  "available": 3
  },
  "homes_total": 5574,
- "added": [
-  "gilbert-1700-e-lakeside-dr-14",
-  "tempe-4718-s-grandview-ave",
-  "mesa-726-dana-avenue"
- ],
+ "added": [],
  "wrote": true
 }
