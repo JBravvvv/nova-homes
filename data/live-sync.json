@@ -1,7 +1,12 @@
 {
- "ran_at": "2026-12-19T17:06:11Z",
+ "ran_at": "2026-12-19T21:19:21Z",
  "sources": {
   "Zillow": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -10,11 +15,6 @@
    "ok": true,
    "found": 10,
    "error": null
-  },
-  "Trulia": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "Progress Residential": {
    "ok": true,
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 104,
+   "found": 105,
    "error": null
   },
   "Zumper": {
@@ -46,7 +46,7 @@
    "ok": true,
    "found": 10,
    "error": null,
-   "note": "169 new postings seen, 15 detail pages fetched"
+   "note": "171 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
@@ -56,7 +56,7 @@
   },
   "Redfin": {
    "ok": true,
-   "found": 1642,
+   "found": 1644,
    "error": null
   },
   "Realtor.com": {
@@ -75,27 +75,29 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2020,
+ "candidates": 2023,
  "dropped": {
-  "in_homes": 1244,
+  "in_homes": 1251,
   "bad": 15,
   "merged": 0,
-  "under_floor": 761
+  "under_floor": 756
  },
- "new": 0,
+ "new": 1,
  "verified": {
-  "confirmed": 1529,
-  "not_seen": 764,
-  "unchanged": 1437,
+  "confirmed": 1528,
+  "not_seen": 763,
+  "unchanged": 1439,
   "gone": 0,
   "back": 0
  },
  "updated": {
   "photos": 1,
-  "rent": 11,
-  "available": 3
+  "rent": 1,
+  "available": 0
  },
- "homes_total": 5574,
- "added": [],
+ "homes_total": 5575,
+ "added": [
+  "scottsdale-9295-e-camino-del-santo"
+ ],
  "wrote": true
 }
