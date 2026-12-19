@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-19T05:13:26Z",
+ "ran_at": "2026-12-19T12:08:45Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -13,17 +13,17 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 28,
+   "found": 27,
+   "error": null
+  },
+  "Invitation Homes": {
+   "ok": true,
+   "found": 10,
    "error": null
   },
   "AMH": {
    "ok": true,
    "found": 42,
-   "error": null
-  },
-  "Invitation Homes": {
-   "ok": true,
-   "found": 9,
    "error": null
   },
   "AppFolio": {
@@ -32,31 +32,31 @@
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Rentable": {
+  "Tricon Residential": {
    "ok": true,
-   "found": 111,
-   "error": null
+   "found": 4,
+   "error": null,
+   "note": "12 in-area homes in sitemap, 8 not yet in homes.json"
   },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
+  "Rentable": {
+   "ok": true,
+   "found": 104,
+   "error": null
+  },
   "Craigslist": {
    "ok": true,
    "found": 10,
    "error": null,
-   "note": "176 new postings seen, 15 detail pages fetched"
-  },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 5,
-   "error": null,
-   "note": "21 in-area homes in sitemap, 17 not yet in homes.json"
+   "note": "168 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 1639,
+   "found": 1642,
    "error": null
   },
   "Realtor.com": {
@@ -75,36 +75,31 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2029,
+ "candidates": 2024,
  "dropped": {
-  "in_homes": 1243,
+  "in_homes": 1247,
   "bad": 15,
   "merged": 0,
-  "under_floor": 763
+  "under_floor": 759
  },
- "new": 8,
+ "new": 3,
  "verified": {
-  "confirmed": 1520,
-  "not_seen": 958,
-  "unchanged": 1429,
-  "gone": 190,
-  "back": 0
+  "confirmed": 1528,
+  "not_seen": 765,
+  "unchanged": 1434,
+  "gone": 0,
+  "back": 2
  },
  "updated": {
-  "photos": 6,
-  "rent": 4,
-  "available": 2
+  "photos": 4,
+  "rent": 0,
+  "available": 0
  },
- "homes_total": 5571,
+ "homes_total": 5574,
  "added": [
-  "mesa-6009-e-sayan-cir",
-  "mesa-2254-e-university-dr-3",
-  "gilbert-1109-w-laurel-ave",
-  "gilbert-1822-e-chelsea-ln-102",
-  "gilbert-3453-e-alfalfa-dr",
-  "chandler-126-e-gemini-pl",
-  "chandler-126-e-gemini-pl-2",
-  "gilbert-2282-e-tomahawk-dr"
+  "gilbert-1700-e-lakeside-dr-14",
+  "tempe-4718-s-grandview-ave",
+  "mesa-726-dana-avenue"
  ],
  "wrote": true
 }
