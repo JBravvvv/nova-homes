@@ -1,15 +1,10 @@
 {
- "ran_at": "2026-12-20T00:58:45Z",
+ "ran_at": "2026-12-20T08:11:21Z",
  "sources": {
   "Zillow": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Invitation Homes": {
-   "ok": true,
-   "found": 10,
-   "error": null
   },
   "Trulia": {
    "ok": false,
@@ -18,7 +13,12 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 20,
+   "found": 27,
+   "error": null
+  },
+  "Invitation Homes": {
+   "ok": true,
+   "found": 10,
    "error": null
   },
   "AMH": {
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 105,
+   "found": 116,
    "error": null
   },
   "Zumper": {
@@ -44,19 +44,19 @@
   },
   "Craigslist": {
    "ok": true,
-   "found": 10,
+   "found": 9,
    "error": null,
-   "note": "168 new postings seen, 15 detail pages fetched"
+   "note": "169 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 0,
+   "found": 7,
    "error": null,
    "note": "19 in-area homes in sitemap, 15 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1645,
+   "found": 1622,
    "error": null
   },
   "Realtor.com": {
@@ -75,27 +75,29 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2017,
+ "candidates": 2018,
  "dropped": {
-  "in_homes": 1251,
+  "in_homes": 1250,
   "bad": 15,
   "merged": 0,
-  "under_floor": 751
+  "under_floor": 752
  },
- "new": 0,
+ "new": 1,
  "verified": {
-  "confirmed": 1533,
-  "not_seen": 770,
-  "unchanged": 1430,
-  "gone": 0,
-  "back": 2
+  "confirmed": 1517,
+  "not_seen": 766,
+  "unchanged": 1450,
+  "gone": 147,
+  "back": 0
  },
  "updated": {
-  "photos": 1,
-  "rent": 1,
+  "photos": 2,
+  "rent": 2,
   "available": 0
  },
- "homes_total": 5575,
- "added": [],
+ "homes_total": 5576,
+ "added": [
+  "mesa-1920-w-lindner-ave-242"
+ ],
  "wrote": true
 }
