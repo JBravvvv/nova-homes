@@ -1,12 +1,7 @@
 {
- "ran_at": "2026-12-19T21:19:21Z",
+ "ran_at": "2026-12-20T00:58:45Z",
  "sources": {
   "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -16,19 +11,24 @@
    "found": 10,
    "error": null
   },
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "Progress Residential": {
    "ok": true,
-   "found": 27,
+   "found": 20,
    "error": null
   },
   "AMH": {
    "ok": true,
-   "found": 42,
+   "found": 41,
    "error": null
   },
   "AppFolio": {
    "ok": true,
-   "found": 185,
+   "found": 186,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
@@ -46,7 +46,7 @@
    "ok": true,
    "found": 10,
    "error": null,
-   "note": "171 new postings seen, 15 detail pages fetched"
+   "note": "168 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
@@ -56,7 +56,7 @@
   },
   "Redfin": {
    "ok": true,
-   "found": 1644,
+   "found": 1645,
    "error": null
   },
   "Realtor.com": {
@@ -75,20 +75,20 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2023,
+ "candidates": 2017,
  "dropped": {
   "in_homes": 1251,
   "bad": 15,
   "merged": 0,
-  "under_floor": 756
+  "under_floor": 751
  },
- "new": 1,
+ "new": 0,
  "verified": {
-  "confirmed": 1528,
-  "not_seen": 763,
-  "unchanged": 1439,
+  "confirmed": 1533,
+  "not_seen": 770,
+  "unchanged": 1430,
   "gone": 0,
-  "back": 0
+  "back": 2
  },
  "updated": {
   "photos": 1,
@@ -96,8 +96,6 @@
   "available": 0
  },
  "homes_total": 5575,
- "added": [
-  "scottsdale-9295-e-camino-del-santo"
- ],
+ "added": [],
  "wrote": true
 }
