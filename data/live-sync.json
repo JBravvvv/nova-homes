@@ -1,12 +1,7 @@
 {
- "ran_at": "2026-12-20T14:33:34Z",
+ "ran_at": "2026-12-20T20:05:58Z",
  "sources": {
   "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -16,9 +11,14 @@
    "found": 10,
    "error": null
   },
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "Progress Residential": {
    "ok": true,
-   "found": 30,
+   "found": 28,
    "error": null
   },
   "AMH": {
@@ -26,16 +26,16 @@
    "found": 41,
    "error": null
   },
+  "Rentable": {
+   "ok": true,
+   "found": 103,
+   "error": null
+  },
   "AppFolio": {
    "ok": true,
    "found": 186,
    "error": null,
    "note": "21 manager sites; 0 failed"
-  },
-  "Rentable": {
-   "ok": true,
-   "found": 104,
-   "error": null
   },
   "Zumper": {
    "ok": false,
@@ -46,7 +46,7 @@
    "ok": true,
    "found": 9,
    "error": null,
-   "note": "166 new postings seen, 15 detail pages fetched"
+   "note": "167 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
@@ -75,25 +75,25 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2001,
+ "candidates": 1998,
  "dropped": {
-  "in_homes": 1235,
+  "in_homes": 1239,
   "bad": 15,
   "merged": 0,
-  "under_floor": 751
+  "under_floor": 744
  },
  "new": 0,
  "verified": {
-  "confirmed": 1515,
-  "not_seen": 618,
-  "unchanged": 1454,
+  "confirmed": 1520,
+  "not_seen": 617,
+  "unchanged": 1450,
   "gone": 0,
   "back": 0
  },
  "updated": {
-  "photos": 1,
-  "rent": 7,
-  "available": 0
+  "photos": 0,
+  "rent": 11,
+  "available": 3
  },
  "homes_total": 5576,
  "added": [],
