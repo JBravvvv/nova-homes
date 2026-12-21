@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-21T15:22:50Z",
+ "ran_at": "2026-12-21T23:02:01Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,7 +18,7 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 20,
+   "found": 23,
    "error": null
   },
   "AMH": {
@@ -28,13 +28,13 @@
   },
   "AppFolio": {
    "ok": true,
-   "found": 185,
+   "found": 182,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
   "Rentable": {
    "ok": true,
-   "found": 106,
+   "found": 103,
    "error": null
   },
   "Zumper": {
@@ -42,21 +42,21 @@
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 0,
-   "error": null,
-   "note": "15 in-area homes in sitemap, 10 not yet in homes.json"
-  },
   "Craigslist": {
    "ok": true,
    "found": 9,
    "error": null,
-   "note": "169 new postings seen, 15 detail pages fetched"
+   "note": "168 new postings seen, 15 detail pages fetched"
+  },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 0,
+   "error": null,
+   "note": "20 in-area homes in sitemap, 14 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1591,
+   "found": 1597,
    "error": null
   },
   "Realtor.com": {
@@ -75,30 +75,30 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1964,
+ "candidates": 1967,
  "dropped": {
-  "in_homes": 1216,
+  "in_homes": 1220,
   "bad": 15,
   "merged": 0,
-  "under_floor": 731
+  "under_floor": 730
  },
  "new": 2,
  "verified": {
-  "confirmed": 1494,
-  "not_seen": 654,
-  "unchanged": 1444,
+  "confirmed": 1498,
+  "not_seen": 651,
+  "unchanged": 1447,
   "gone": 0,
-  "back": 0
+  "back": 2
  },
  "updated": {
-  "photos": 1,
-  "rent": 3,
-  "available": 2
+  "photos": 3,
+  "rent": 17,
+  "available": 6
  },
- "homes_total": 5583,
+ "homes_total": 5585,
  "added": [
-  "scottsdale-10439-e-salt-bush-dr",
-  "mesa-1836-n-stapley-drive-108"
+  "mesa-1836-n-stapley-dr-108",
+  "chandler-757-e-coconino-dr"
  ],
  "wrote": true
 }
