@@ -1,12 +1,7 @@
 {
- "ran_at": "2026-12-20T23:35:08Z",
+ "ran_at": "2026-12-21T05:41:28Z",
  "sources": {
   "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -16,9 +11,14 @@
    "found": 10,
    "error": null
   },
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "Progress Residential": {
    "ok": true,
-   "found": 21,
+   "found": 28,
    "error": null
   },
   "AMH": {
@@ -26,16 +26,16 @@
    "found": 41,
    "error": null
   },
-  "AppFolio": {
-   "ok": true,
-   "found": 186,
-   "error": null,
-   "note": "21 manager sites; 0 failed"
-  },
   "Rentable": {
    "ok": true,
-   "found": 104,
+   "found": 106,
    "error": null
+  },
+  "AppFolio": {
+   "ok": true,
+   "found": 185,
+   "error": null,
+   "note": "21 manager sites; 0 failed"
   },
   "Zumper": {
    "ok": false,
@@ -44,19 +44,19 @@
   },
   "Craigslist": {
    "ok": true,
-   "found": 9,
+   "found": 8,
    "error": null,
-   "note": "165 new postings seen, 15 detail pages fetched"
+   "note": "169 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 0,
+   "found": 2,
    "error": null,
-   "note": "20 in-area homes in sitemap, 16 not yet in homes.json"
+   "note": "21 in-area homes in sitemap, 16 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1622,
+   "found": 1588,
    "error": null
   },
   "Realtor.com": {
@@ -75,30 +75,31 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1993,
+ "candidates": 1968,
  "dropped": {
-  "in_homes": 1229,
-  "bad": 15,
+  "in_homes": 1221,
+  "bad": 14,
   "merged": 0,
-  "under_floor": 747
+  "under_floor": 730
  },
- "new": 2,
+ "new": 3,
  "verified": {
-  "confirmed": 1512,
-  "not_seen": 615,
-  "unchanged": 1460,
-  "gone": 1,
-  "back": 0
+  "confirmed": 1486,
+  "not_seen": 661,
+  "unchanged": 1442,
+  "gone": 0,
+  "back": 1
  },
  "updated": {
   "photos": 0,
-  "rent": 0,
+  "rent": 2,
   "available": 1
  },
- "homes_total": 5578,
+ "homes_total": 5581,
  "added": [
-  "pv-7401-n-scottsdale-rd-44",
-  "mesa-4328-e-baywood-ave"
+  "arcadia-3711-e-monterosa-st-7",
+  "tempe-4522-s-alder-dr",
+  "tempe-3306-s-mcallister-ave"
  ],
  "wrote": true
 }
