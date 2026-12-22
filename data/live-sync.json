@@ -1,7 +1,12 @@
 {
- "ran_at": "2026-12-22T15:53:24Z",
+ "ran_at": "2026-12-22T21:29:04Z",
  "sources": {
   "Zillow": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -11,30 +16,25 @@
    "found": 10,
    "error": null
   },
-  "Trulia": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "Progress Residential": {
    "ok": true,
-   "found": 25,
+   "found": 21,
    "error": null
   },
   "AMH": {
    "ok": true,
-   "found": 42,
+   "found": 41,
    "error": null
   },
   "AppFolio": {
    "ok": true,
-   "found": 182,
+   "found": 179,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
   "Rentable": {
    "ok": true,
-   "found": 106,
+   "found": 103,
    "error": null
   },
   "Zumper": {
@@ -42,21 +42,21 @@
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 3,
+   "error": null,
+   "note": "13 in-area homes in sitemap, 9 not yet in homes.json"
+  },
   "Craigslist": {
    "ok": true,
    "found": 9,
    "error": null,
-   "note": "169 new postings seen, 15 detail pages fetched"
-  },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 1,
-   "error": null,
-   "note": "23 in-area homes in sitemap, 20 not yet in homes.json"
+   "note": "170 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 1593,
+   "found": 1597,
    "error": null
   },
   "Realtor.com": {
@@ -75,34 +75,29 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1968,
+ "candidates": 1963,
  "dropped": {
-  "in_homes": 1213,
-  "bad": 15,
-  "merged": 1,
+  "in_homes": 1215,
+  "bad": 14,
+  "merged": 0,
   "under_floor": 733
  },
- "new": 6,
+ "new": 1,
  "verified": {
-  "confirmed": 1496,
-  "not_seen": 635,
-  "unchanged": 1446,
+  "confirmed": 1495,
+  "not_seen": 632,
+  "unchanged": 1457,
   "gone": 0,
-  "back": 0
+  "back": 1
  },
  "updated": {
   "photos": 2,
-  "rent": 6,
-  "available": 2
+  "rent": 17,
+  "available": 6
  },
- "homes_total": 5599,
+ "homes_total": 5600,
  "added": [
-  "ahwatukee-14418-s-40th-st",
-  "scottsdale-11105-e-poinsettia-dr",
-  "mesa-721-e-huber-st",
-  "gilbert-4086-e-rustler-way",
-  "tempe-1735-e-la-jolla-dr",
-  "gilbert-4086-e-rustler-way-2"
+  "chandler-1409-e-mulberry-dr"
  ],
  "wrote": true
 }
