@@ -1,12 +1,7 @@
 {
- "ran_at": "2026-12-22T06:44:49Z",
+ "ran_at": "2026-12-22T15:53:24Z",
  "sources": {
   "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -16,9 +11,14 @@
    "found": 10,
    "error": null
   },
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "Progress Residential": {
    "ok": true,
-   "found": 19,
+   "found": 25,
    "error": null
   },
   "AMH": {
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 117,
+   "found": 106,
    "error": null
   },
   "Zumper": {
@@ -46,17 +46,17 @@
    "ok": true,
    "found": 9,
    "error": null,
-   "note": "171 new postings seen, 15 detail pages fetched"
+   "note": "169 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 0,
+   "found": 1,
    "error": null,
-   "note": "27 in-area homes in sitemap, 22 not yet in homes.json"
+   "note": "23 in-area homes in sitemap, 20 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1586,
+   "found": 1593,
    "error": null
   },
   "Realtor.com": {
@@ -75,36 +75,34 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1965,
+ "candidates": 1968,
  "dropped": {
-  "in_homes": 1210,
+  "in_homes": 1213,
   "bad": 15,
-  "merged": 0,
-  "under_floor": 732
+  "merged": 1,
+  "under_floor": 733
  },
- "new": 8,
+ "new": 6,
  "verified": {
-  "confirmed": 1492,
-  "not_seen": 670,
-  "unchanged": 1437,
-  "gone": 30,
-  "back": 1
+  "confirmed": 1496,
+  "not_seen": 635,
+  "unchanged": 1446,
+  "gone": 0,
+  "back": 0
  },
  "updated": {
   "photos": 2,
-  "rent": 8,
-  "available": 3
+  "rent": 6,
+  "available": 2
  },
- "homes_total": 5593,
+ "homes_total": 5599,
  "added": [
-  "scottsdale-7453-e-almeria-rd",
-  "scottsdale-5000-n-camelback-ridge-dr-102",
-  "gilbert-4038-e-bruce-ave",
-  "mesa-441-s-maple-93",
-  "chandler-481-n-jesse-st",
-  "chandler-1133-e-jade-dr",
-  "gilbert-3545-e-crescent-way",
-  "scottsdale-6839-e-pinchot-ave"
+  "ahwatukee-14418-s-40th-st",
+  "scottsdale-11105-e-poinsettia-dr",
+  "mesa-721-e-huber-st",
+  "gilbert-4086-e-rustler-way",
+  "tempe-1735-e-la-jolla-dr",
+  "gilbert-4086-e-rustler-way-2"
  ],
  "wrote": true
 }
