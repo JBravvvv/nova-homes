@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-21T23:02:01Z",
+ "ran_at": "2026-12-22T06:44:49Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,12 +18,12 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 23,
+   "found": 19,
    "error": null
   },
   "AMH": {
    "ok": true,
-   "found": 43,
+   "found": 42,
    "error": null
   },
   "AppFolio": {
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 103,
+   "found": 117,
    "error": null
   },
   "Zumper": {
@@ -46,17 +46,17 @@
    "ok": true,
    "found": 9,
    "error": null,
-   "note": "168 new postings seen, 15 detail pages fetched"
+   "note": "171 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
    "found": 0,
    "error": null,
-   "note": "20 in-area homes in sitemap, 14 not yet in homes.json"
+   "note": "27 in-area homes in sitemap, 22 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1597,
+   "found": 1586,
    "error": null
   },
   "Realtor.com": {
@@ -75,30 +75,36 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1967,
+ "candidates": 1965,
  "dropped": {
-  "in_homes": 1220,
+  "in_homes": 1210,
   "bad": 15,
   "merged": 0,
-  "under_floor": 730
+  "under_floor": 732
  },
- "new": 2,
+ "new": 8,
  "verified": {
-  "confirmed": 1498,
-  "not_seen": 651,
-  "unchanged": 1447,
-  "gone": 0,
-  "back": 2
+  "confirmed": 1492,
+  "not_seen": 670,
+  "unchanged": 1437,
+  "gone": 30,
+  "back": 1
  },
  "updated": {
-  "photos": 3,
-  "rent": 17,
-  "available": 6
+  "photos": 2,
+  "rent": 8,
+  "available": 3
  },
- "homes_total": 5585,
+ "homes_total": 5593,
  "added": [
-  "mesa-1836-n-stapley-dr-108",
-  "chandler-757-e-coconino-dr"
+  "scottsdale-7453-e-almeria-rd",
+  "scottsdale-5000-n-camelback-ridge-dr-102",
+  "gilbert-4038-e-bruce-ave",
+  "mesa-441-s-maple-93",
+  "chandler-481-n-jesse-st",
+  "chandler-1133-e-jade-dr",
+  "gilbert-3545-e-crescent-way",
+  "scottsdale-6839-e-pinchot-ave"
  ],
  "wrote": true
 }
