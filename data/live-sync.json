@@ -1,6 +1,21 @@
 {
- "ran_at": "2026-12-23T02:21:22Z",
+ "ran_at": "2026-12-23T11:29:41Z",
  "sources": {
+  "Invitation Homes": {
+   "ok": true,
+   "found": 10,
+   "error": null
+  },
+  "Progress Residential": {
+   "ok": true,
+   "found": 27,
+   "error": null
+  },
+  "AMH": {
+   "ok": true,
+   "found": 41,
+   "error": null
+  },
   "Zillow": {
    "ok": false,
    "found": 0,
@@ -11,52 +26,37 @@
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "Progress Residential": {
-   "ok": true,
-   "found": 25,
-   "error": null
-  },
-  "Invitation Homes": {
-   "ok": true,
-   "found": 10,
-   "error": null
-  },
-  "AMH": {
-   "ok": true,
-   "found": 41,
-   "error": null
-  },
   "AppFolio": {
    "ok": true,
    "found": 175,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Rentable": {
+  "Tricon Residential": {
    "ok": true,
-   "found": 105,
-   "error": null
+   "found": 3,
+   "error": null,
+   "note": "10 in-area homes in sitemap, 5 not yet in homes.json"
   },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 4,
-   "error": null,
-   "note": "30 in-area homes in sitemap, 24 not yet in homes.json"
-  },
   "Craigslist": {
    "ok": true,
    "found": 11,
    "error": null,
-   "note": "175 new postings seen, 15 detail pages fetched"
+   "note": "174 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 1601,
+   "found": 1591,
+   "error": null
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 102,
    "error": null
   },
   "Realtor.com": {
@@ -75,29 +75,32 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1972,
+ "candidates": 1960,
  "dropped": {
-  "in_homes": 1215,
+  "in_homes": 1204,
   "bad": 14,
   "merged": 0,
-  "under_floor": 742
+  "under_floor": 738
  },
- "new": 1,
+ "new": 4,
  "verified": {
-  "confirmed": 1498,
-  "not_seen": 652,
-  "unchanged": 1436,
-  "gone": 0,
-  "back": 1
+  "confirmed": 1481,
+  "not_seen": 649,
+  "unchanged": 1459,
+  "gone": 8,
+  "back": 2
  },
  "updated": {
-  "photos": 1,
-  "rent": 8,
-  "available": 2
+  "photos": 3,
+  "rent": 6,
+  "available": 5
  },
- "homes_total": 5601,
+ "homes_total": 5605,
  "added": [
-  "gilbert-3654-e-cassia-ln"
+  "mesa-824-leisure-world",
+  "chandler-1312-e-binner-dr",
+  "chandler-2572-e-bellerive-dr",
+  "scottsdale-2108-n-69th-place-scottsdale-85257"
  ],
  "wrote": true
 }
