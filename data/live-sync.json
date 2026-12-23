@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-22T21:29:04Z",
+ "ran_at": "2026-12-23T02:21:22Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -11,14 +11,14 @@
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "Progress Residential": {
+   "ok": true,
+   "found": 25,
+   "error": null
+  },
   "Invitation Homes": {
    "ok": true,
    "found": 10,
-   "error": null
-  },
-  "Progress Residential": {
-   "ok": true,
-   "found": 21,
    "error": null
   },
   "AMH": {
@@ -28,13 +28,13 @@
   },
   "AppFolio": {
    "ok": true,
-   "found": 179,
+   "found": 175,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
   "Rentable": {
    "ok": true,
-   "found": 103,
+   "found": 105,
    "error": null
   },
   "Zumper": {
@@ -44,19 +44,19 @@
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 3,
+   "found": 4,
    "error": null,
-   "note": "13 in-area homes in sitemap, 9 not yet in homes.json"
+   "note": "30 in-area homes in sitemap, 24 not yet in homes.json"
   },
   "Craigslist": {
    "ok": true,
-   "found": 9,
+   "found": 11,
    "error": null,
-   "note": "170 new postings seen, 15 detail pages fetched"
+   "note": "175 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 1597,
+   "found": 1601,
    "error": null
   },
   "Realtor.com": {
@@ -75,29 +75,29 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1963,
+ "candidates": 1972,
  "dropped": {
   "in_homes": 1215,
   "bad": 14,
   "merged": 0,
-  "under_floor": 733
+  "under_floor": 742
  },
  "new": 1,
  "verified": {
-  "confirmed": 1495,
-  "not_seen": 632,
-  "unchanged": 1457,
+  "confirmed": 1498,
+  "not_seen": 652,
+  "unchanged": 1436,
   "gone": 0,
   "back": 1
  },
  "updated": {
-  "photos": 2,
-  "rent": 17,
-  "available": 6
+  "photos": 1,
+  "rent": 8,
+  "available": 2
  },
- "homes_total": 5600,
+ "homes_total": 5601,
  "added": [
-  "chandler-1409-e-mulberry-dr"
+  "gilbert-3654-e-cassia-ln"
  ],
  "wrote": true
 }
