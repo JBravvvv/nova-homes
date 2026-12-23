@@ -1,21 +1,6 @@
 {
- "ran_at": "2026-12-23T11:29:41Z",
+ "ran_at": "2026-12-23T19:00:10Z",
  "sources": {
-  "Invitation Homes": {
-   "ok": true,
-   "found": 10,
-   "error": null
-  },
-  "Progress Residential": {
-   "ok": true,
-   "found": 27,
-   "error": null
-  },
-  "AMH": {
-   "ok": true,
-   "found": 41,
-   "error": null
-  },
   "Zillow": {
    "ok": false,
    "found": 0,
@@ -26,17 +11,31 @@
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "Invitation Homes": {
+   "ok": true,
+   "found": 10,
+   "error": null
+  },
+  "Progress Residential": {
+   "ok": true,
+   "found": 24,
+   "error": null
+  },
+  "AMH": {
+   "ok": true,
+   "found": 41,
+   "error": null
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 103,
+   "error": null
+  },
   "AppFolio": {
    "ok": true,
-   "found": 175,
+   "found": 174,
    "error": null,
    "note": "21 manager sites; 0 failed"
-  },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 3,
-   "error": null,
-   "note": "10 in-area homes in sitemap, 5 not yet in homes.json"
   },
   "Zumper": {
    "ok": false,
@@ -47,16 +46,17 @@
    "ok": true,
    "found": 11,
    "error": null,
-   "note": "174 new postings seen, 15 detail pages fetched"
+   "note": "177 new postings seen, 15 detail pages fetched"
+  },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 0,
+   "error": null,
+   "note": "11 in-area homes in sitemap, 6 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1591,
-   "error": null
-  },
-  "Rentable": {
-   "ok": true,
-   "found": 102,
+   "found": 1596,
    "error": null
   },
   "Realtor.com": {
@@ -75,32 +75,35 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1960,
+ "candidates": 1959,
  "dropped": {
-  "in_homes": 1204,
+  "in_homes": 1205,
   "bad": 14,
-  "merged": 0,
-  "under_floor": 738
+  "merged": 1,
+  "under_floor": 732
  },
- "new": 4,
+ "new": 7,
  "verified": {
-  "confirmed": 1481,
-  "not_seen": 649,
-  "unchanged": 1459,
-  "gone": 8,
-  "back": 2
+  "confirmed": 1483,
+  "not_seen": 639,
+  "unchanged": 1463,
+  "gone": 0,
+  "back": 0
  },
  "updated": {
-  "photos": 3,
-  "rent": 6,
-  "available": 5
+  "photos": 2,
+  "rent": 43,
+  "available": 7
  },
- "homes_total": 5605,
+ "homes_total": 5612,
  "added": [
-  "mesa-824-leisure-world",
-  "chandler-1312-e-binner-dr",
-  "chandler-2572-e-bellerive-dr",
-  "scottsdale-2108-n-69th-place-scottsdale-85257"
+  "ahwatukee-3806-e-south-fork-dr",
+  "mesa-409-n-payton",
+  "mesa-1325-s-tacoma",
+  "gilbert-831-s-nielson-ct",
+  "gilbert-1344-s-bridgegate-dr",
+  "gilbert-688-e-windsor-dr",
+  "tempe-1332-e-hall-street-tempe-az"
  ],
  "wrote": true
 }
