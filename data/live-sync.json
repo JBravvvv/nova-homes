@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-24T08:52:29Z",
+ "ran_at": "2026-12-24T17:16:46Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -11,14 +11,14 @@
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "Progress Residential": {
-   "ok": true,
-   "found": 22,
-   "error": null
-  },
   "Invitation Homes": {
    "ok": true,
    "found": 11,
+   "error": null
+  },
+  "Progress Residential": {
+   "ok": true,
+   "found": 26,
    "error": null
   },
   "AMH": {
@@ -28,13 +28,13 @@
   },
   "AppFolio": {
    "ok": true,
-   "found": 171,
+   "found": 169,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
   "Rentable": {
    "ok": true,
-   "found": 112,
+   "found": 104,
    "error": null
   },
   "Zumper": {
@@ -42,21 +42,21 @@
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Craigslist": {
-   "ok": true,
-   "found": 11,
-   "error": null,
-   "note": "177 new postings seen, 15 detail pages fetched"
-  },
   "Tricon Residential": {
    "ok": true,
    "found": 0,
    "error": null,
-   "note": "17 in-area homes in sitemap, 11 not yet in homes.json"
+   "note": "13 in-area homes in sitemap, 6 not yet in homes.json"
+  },
+  "Craigslist": {
+   "ok": true,
+   "found": 11,
+   "error": null,
+   "note": "175 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 1579,
+   "found": 1595,
    "error": null
   },
   "Realtor.com": {
@@ -75,34 +75,39 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1946,
+ "candidates": 1956,
  "dropped": {
-  "in_homes": 1203,
+  "in_homes": 1207,
   "bad": 13,
-  "merged": 0,
+  "merged": 1,
   "under_floor": 724
  },
- "new": 6,
+ "new": 11,
  "verified": {
-  "confirmed": 1480,
-  "not_seen": 647,
-  "unchanged": 1462,
+  "confirmed": 1484,
+  "not_seen": 646,
+  "unchanged": 1466,
   "gone": 0,
-  "back": 2
+  "back": 1
  },
  "updated": {
-  "photos": 1,
-  "rent": 9,
+  "photos": 5,
+  "rent": 8,
   "available": 4
  },
- "homes_total": 5623,
+ "homes_total": 5634,
  "added": [
-  "scottsdale-8736-e-cheery-lynn-rd",
-  "gilbert-3527-e-juanita-ave",
-  "gilbert-2250-e-citadel-dr",
-  "mesa-9909-e-kinetic-dr",
-  "gilbert-2250-e-citadel-dr-2",
-  "gilbert-3527-e-juanita-ave-2"
+  "mesa-8729-e-kiva-ave",
+  "mesa-8751-e-kiowa-ave",
+  "gilbert-3642-e-timberline-rd",
+  "chandler-2653-e-remington-pl",
+  "chandler-506-s-soho-ln",
+  "chandler-499-s-soho-ln",
+  "chandler-494-s-soho-ln",
+  "chandler-482-s-soho-ln",
+  "chandler-511-s-soho-ln",
+  "chandler-487-s-soho-ln",
+  "chandler-505-s-soho-ln"
  ],
  "wrote": true
 }
