@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-24T00:22:45Z",
+ "ran_at": "2026-12-24T08:52:29Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -13,7 +13,7 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 30,
+   "found": 22,
    "error": null
   },
   "Invitation Homes": {
@@ -28,13 +28,13 @@
   },
   "AppFolio": {
    "ok": true,
-   "found": 172,
+   "found": 171,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
   "Rentable": {
    "ok": true,
-   "found": 107,
+   "found": 112,
    "error": null
   },
   "Zumper": {
@@ -42,21 +42,21 @@
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 1,
-   "error": null,
-   "note": "13 in-area homes in sitemap, 8 not yet in homes.json"
-  },
   "Craigslist": {
    "ok": true,
    "found": 11,
    "error": null,
-   "note": "173 new postings seen, 15 detail pages fetched"
+   "note": "177 new postings seen, 15 detail pages fetched"
+  },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 0,
+   "error": null,
+   "note": "17 in-area homes in sitemap, 11 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1598,
+   "found": 1579,
    "error": null
   },
   "Realtor.com": {
@@ -75,33 +75,34 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1970,
+ "candidates": 1946,
  "dropped": {
-  "in_homes": 1218,
-  "bad": 14,
+  "in_homes": 1203,
+  "bad": 13,
   "merged": 0,
-  "under_floor": 733
+  "under_floor": 724
  },
- "new": 5,
+ "new": 6,
  "verified": {
-  "confirmed": 1493,
-  "not_seen": 660,
-  "unchanged": 1440,
-  "gone": 11,
-  "back": 1
+  "confirmed": 1480,
+  "not_seen": 647,
+  "unchanged": 1462,
+  "gone": 0,
+  "back": 2
  },
  "updated": {
-  "photos": 0,
-  "rent": 14,
-  "available": 3
+  "photos": 1,
+  "rent": 9,
+  "available": 4
  },
- "homes_total": 5617,
+ "homes_total": 5623,
  "added": [
-  "scottsdale-10015-e-mountain-view-rd-1007",
-  "scottsdale-2750-n-60th-st",
-  "gilbert-879-s-utilis-dr",
-  "tempe-1419-s-kenneth-pl-4",
-  "tempe-951-e-leeward-ln"
+  "scottsdale-8736-e-cheery-lynn-rd",
+  "gilbert-3527-e-juanita-ave",
+  "gilbert-2250-e-citadel-dr",
+  "mesa-9909-e-kinetic-dr",
+  "gilbert-2250-e-citadel-dr-2",
+  "gilbert-3527-e-juanita-ave-2"
  ],
  "wrote": true
 }
