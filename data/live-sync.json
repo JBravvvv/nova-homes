@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-23T19:00:10Z",
+ "ran_at": "2026-12-24T00:22:45Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -11,52 +11,52 @@
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "Invitation Homes": {
-   "ok": true,
-   "found": 10,
-   "error": null
-  },
   "Progress Residential": {
    "ok": true,
-   "found": 24,
+   "found": 30,
+   "error": null
+  },
+  "Invitation Homes": {
+   "ok": true,
+   "found": 11,
    "error": null
   },
   "AMH": {
    "ok": true,
-   "found": 41,
-   "error": null
-  },
-  "Rentable": {
-   "ok": true,
-   "found": 103,
+   "found": 40,
    "error": null
   },
   "AppFolio": {
    "ok": true,
-   "found": 174,
+   "found": 172,
    "error": null,
    "note": "21 manager sites; 0 failed"
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 107,
+   "error": null
   },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 1,
+   "error": null,
+   "note": "13 in-area homes in sitemap, 8 not yet in homes.json"
+  },
   "Craigslist": {
    "ok": true,
    "found": 11,
    "error": null,
-   "note": "177 new postings seen, 15 detail pages fetched"
-  },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 0,
-   "error": null,
-   "note": "11 in-area homes in sitemap, 6 not yet in homes.json"
+   "note": "173 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 1596,
+   "found": 1598,
    "error": null
   },
   "Realtor.com": {
@@ -75,35 +75,33 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1959,
+ "candidates": 1970,
  "dropped": {
-  "in_homes": 1205,
+  "in_homes": 1218,
   "bad": 14,
-  "merged": 1,
-  "under_floor": 732
+  "merged": 0,
+  "under_floor": 733
  },
- "new": 7,
+ "new": 5,
  "verified": {
-  "confirmed": 1483,
-  "not_seen": 639,
-  "unchanged": 1463,
-  "gone": 0,
-  "back": 0
+  "confirmed": 1493,
+  "not_seen": 660,
+  "unchanged": 1440,
+  "gone": 11,
+  "back": 1
  },
  "updated": {
-  "photos": 2,
-  "rent": 43,
-  "available": 7
+  "photos": 0,
+  "rent": 14,
+  "available": 3
  },
- "homes_total": 5612,
+ "homes_total": 5617,
  "added": [
-  "ahwatukee-3806-e-south-fork-dr",
-  "mesa-409-n-payton",
-  "mesa-1325-s-tacoma",
-  "gilbert-831-s-nielson-ct",
-  "gilbert-1344-s-bridgegate-dr",
-  "gilbert-688-e-windsor-dr",
-  "tempe-1332-e-hall-street-tempe-az"
+  "scottsdale-10015-e-mountain-view-rd-1007",
+  "scottsdale-2750-n-60th-st",
+  "gilbert-879-s-utilis-dr",
+  "tempe-1419-s-kenneth-pl-4",
+  "tempe-951-e-leeward-ln"
  ],
  "wrote": true
 }
