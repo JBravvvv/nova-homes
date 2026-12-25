@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-24T22:56:08Z",
+ "ran_at": "2026-12-25T06:00:30Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,7 +18,7 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 27,
+   "found": 25,
    "error": null
   },
   "AMH": {
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 105,
+   "found": 113,
    "error": null
   },
   "Zumper": {
@@ -44,20 +44,20 @@
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 1,
+   "found": 0,
    "error": null,
-   "note": "12 in-area homes in sitemap, 5 not yet in homes.json"
+   "note": "29 in-area homes in sitemap, 22 not yet in homes.json"
+  },
+  "Redfin": {
+   "ok": true,
+   "found": 1563,
+   "error": null
   },
   "Craigslist": {
    "ok": true,
    "found": 11,
    "error": null,
    "note": "175 new postings seen, 15 detail pages fetched"
-  },
-  "Redfin": {
-   "ok": true,
-   "found": 1597,
-   "error": null
   },
   "Realtor.com": {
    "ok": false,
@@ -75,30 +75,33 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1961,
+ "candidates": 1932,
  "dropped": {
-  "in_homes": 1215,
+  "in_homes": 1199,
   "bad": 13,
   "merged": 0,
-  "under_floor": 731
+  "under_floor": 715
  },
- "new": 2,
+ "new": 5,
  "verified": {
-  "confirmed": 1489,
-  "not_seen": 646,
-  "unchanged": 1473,
-  "gone": 17,
+  "confirmed": 1467,
+  "not_seen": 678,
+  "unchanged": 1449,
+  "gone": 0,
   "back": 1
  },
  "updated": {
   "photos": 0,
-  "rent": 1,
-  "available": 5
+  "rent": 2,
+  "available": 0
  },
- "homes_total": 5636,
+ "homes_total": 5641,
  "added": [
-  "chandler-7088-w-linda-ln",
-  "mesa-4817-s-mole"
+  "mesa-5407-e-fountain-cir",
+  "gilbert-696-s-concord-st",
+  "gilbert-3344-e-kesler-ln",
+  "chandler-2342-w-hemlock-ct",
+  "chandler-2342-w-hemlock-ct-2"
  ],
  "wrote": true
 }
