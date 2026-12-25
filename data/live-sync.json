@@ -1,16 +1,6 @@
 {
- "ran_at": "2026-12-25T06:00:30Z",
+ "ran_at": "2026-12-25T13:47:41Z",
  "sources": {
-  "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Trulia": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "Invitation Homes": {
    "ok": true,
    "found": 11,
@@ -26,6 +16,16 @@
    "found": 40,
    "error": null
   },
+  "Zillow": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "AppFolio": {
    "ok": true,
    "found": 169,
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 113,
+   "found": 105,
    "error": null
   },
   "Zumper": {
@@ -46,18 +46,18 @@
    "ok": true,
    "found": 0,
    "error": null,
-   "note": "29 in-area homes in sitemap, 22 not yet in homes.json"
-  },
-  "Redfin": {
-   "ok": true,
-   "found": 1563,
-   "error": null
+   "note": "29 in-area homes in sitemap, 20 not yet in homes.json"
   },
   "Craigslist": {
    "ok": true,
    "found": 11,
    "error": null,
-   "note": "175 new postings seen, 15 detail pages fetched"
+   "note": "170 new postings seen, 15 detail pages fetched"
+  },
+  "Redfin": {
+   "ok": true,
+   "found": 1566,
+   "error": null
   },
   "Realtor.com": {
    "ok": false,
@@ -75,33 +75,31 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1932,
+ "candidates": 1927,
  "dropped": {
-  "in_homes": 1199,
+  "in_homes": 1197,
   "bad": 13,
-  "merged": 0,
-  "under_floor": 715
+  "merged": 1,
+  "under_floor": 713
  },
- "new": 5,
+ "new": 3,
  "verified": {
-  "confirmed": 1467,
-  "not_seen": 678,
-  "unchanged": 1449,
+  "confirmed": 1465,
+  "not_seen": 676,
+  "unchanged": 1459,
   "gone": 0,
   "back": 1
  },
  "updated": {
-  "photos": 0,
-  "rent": 2,
-  "available": 0
+  "photos": 1,
+  "rent": 4,
+  "available": 1
  },
- "homes_total": 5641,
+ "homes_total": 5644,
  "added": [
-  "mesa-5407-e-fountain-cir",
-  "gilbert-696-s-concord-st",
-  "gilbert-3344-e-kesler-ln",
-  "chandler-2342-w-hemlock-ct",
-  "chandler-2342-w-hemlock-ct-2"
+  "gilbert-4345-e-carla-vista-dr",
+  "tempe-1025-w-17th-pl",
+  "tempe-3403-s-terrace-rd"
  ],
  "wrote": true
 }
