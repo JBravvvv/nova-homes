@@ -1,14 +1,24 @@
 {
- "ran_at": "2026-12-25T13:47:41Z",
+ "ran_at": "2026-12-25T19:50:49Z",
  "sources": {
+  "Zillow": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "Invitation Homes": {
    "ok": true,
    "found": 11,
    "error": null
   },
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "Progress Residential": {
    "ok": true,
-   "found": 25,
+   "found": 30,
    "error": null
   },
   "AMH": {
@@ -16,15 +26,10 @@
    "found": 40,
    "error": null
   },
-  "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Trulia": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+  "Rentable": {
+   "ok": true,
+   "found": 106,
+   "error": null
   },
   "AppFolio": {
    "ok": true,
@@ -32,31 +37,26 @@
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Rentable": {
-   "ok": true,
-   "found": 105,
-   "error": null
-  },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 0,
-   "error": null,
-   "note": "29 in-area homes in sitemap, 20 not yet in homes.json"
-  },
   "Craigslist": {
    "ok": true,
    "found": 11,
    "error": null,
-   "note": "170 new postings seen, 15 detail pages fetched"
+   "note": "171 new postings seen, 15 detail pages fetched"
+  },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 2,
+   "error": null,
+   "note": "31 in-area homes in sitemap, 21 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1566,
+   "found": 1568,
    "error": null
   },
   "Realtor.com": {
@@ -75,31 +75,27 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1927,
+ "candidates": 1937,
  "dropped": {
-  "in_homes": 1197,
+  "in_homes": 1206,
   "bad": 13,
-  "merged": 1,
-  "under_floor": 713
+  "merged": 0,
+  "under_floor": 718
  },
- "new": 3,
+ "new": 0,
  "verified": {
-  "confirmed": 1465,
+  "confirmed": 1469,
   "not_seen": 676,
-  "unchanged": 1459,
+  "unchanged": 1458,
   "gone": 0,
-  "back": 1
+  "back": 0
  },
  "updated": {
-  "photos": 1,
-  "rent": 4,
-  "available": 1
+  "photos": 0,
+  "rent": 1,
+  "available": 4
  },
  "homes_total": 5644,
- "added": [
-  "gilbert-4345-e-carla-vista-dr",
-  "tempe-1025-w-17th-pl",
-  "tempe-3403-s-terrace-rd"
- ],
+ "added": [],
  "wrote": true
 }
