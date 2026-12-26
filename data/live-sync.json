@@ -1,30 +1,30 @@
 {
- "ran_at": "2026-12-26T18:52:27Z",
+ "ran_at": "2026-12-26T23:40:57Z",
  "sources": {
-  "Trulia": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+  "Invitation Homes": {
+   "ok": true,
+   "found": 11,
+   "error": null
   },
   "Progress Residential": {
    "ok": true,
    "found": 26,
    "error": null
   },
-  "Invitation Homes": {
-   "ok": true,
-   "found": 11,
-   "error": null
-  },
   "AMH": {
    "ok": true,
    "found": 40,
    "error": null
+  },
+  "Zillow": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "AppFolio": {
    "ok": true,
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 103,
+   "found": 104,
    "error": null
   },
   "Zumper": {
@@ -48,16 +48,16 @@
    "error": null,
    "note": "16 in-area homes in sitemap, 8 not yet in homes.json"
   },
+  "Redfin": {
+   "ok": true,
+   "found": 1555,
+   "error": null
+  },
   "Craigslist": {
    "ok": true,
    "found": 11,
    "error": null,
-   "note": "168 new postings seen, 15 detail pages fetched"
-  },
-  "Redfin": {
-   "ok": true,
-   "found": 1556,
-   "error": null
+   "note": "170 new postings seen, 15 detail pages fetched"
   },
   "Realtor.com": {
    "ok": false,
@@ -77,23 +77,23 @@
  },
  "candidates": 1916,
  "dropped": {
-  "in_homes": 1203,
+  "in_homes": 1195,
   "bad": 13,
   "merged": 0,
-  "under_floor": 700
+  "under_floor": 708
  },
  "new": 0,
  "verified": {
-  "confirmed": 1465,
+  "confirmed": 1464,
   "not_seen": 647,
-  "unchanged": 1464,
+  "unchanged": 1465,
   "gone": 0,
-  "back": 4
+  "back": 0
  },
  "updated": {
-  "photos": 1,
-  "rent": 1,
-  "available": 4
+  "photos": 0,
+  "rent": 0,
+  "available": 0
  },
  "homes_total": 5648,
  "added": [],
