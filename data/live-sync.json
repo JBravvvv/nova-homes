@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-25T23:59:57Z",
+ "ran_at": "2026-12-26T05:53:56Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -18,12 +18,7 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 26,
-   "error": null
-  },
-  "AMH": {
-   "ok": true,
-   "found": 40,
+   "found": 25,
    "error": null
   },
   "AppFolio": {
@@ -32,9 +27,14 @@
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
+  "AMH": {
+   "ok": true,
+   "found": 40,
+   "error": null
+  },
   "Rentable": {
    "ok": true,
-   "found": 103,
+   "found": 113,
    "error": null
   },
   "Zumper": {
@@ -44,20 +44,20 @@
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 1,
+   "found": 0,
    "error": null,
-   "note": "29 in-area homes in sitemap, 20 not yet in homes.json"
+   "note": "27 in-area homes in sitemap, 21 not yet in homes.json"
+  },
+  "Redfin": {
+   "ok": true,
+   "found": 1551,
+   "error": null
   },
   "Craigslist": {
    "ok": true,
    "found": 11,
    "error": null,
-   "note": "171 new postings seen, 15 detail pages fetched"
-  },
-  "Redfin": {
-   "ok": true,
-   "found": 1570,
-   "error": null
+   "note": "170 new postings seen, 15 detail pages fetched"
   },
   "Realtor.com": {
    "ok": false,
@@ -75,29 +75,29 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1931,
+ "candidates": 1920,
  "dropped": {
-  "in_homes": 1203,
+  "in_homes": 1200,
   "bad": 13,
   "merged": 0,
-  "under_floor": 714
+  "under_floor": 706
  },
  "new": 1,
  "verified": {
-  "confirmed": 1468,
-  "not_seen": 675,
-  "unchanged": 1460,
-  "gone": 0,
-  "back": 0
+  "confirmed": 1462,
+  "not_seen": 689,
+  "unchanged": 1454,
+  "gone": 36,
+  "back": 1
  },
  "updated": {
   "photos": 0,
-  "rent": 0,
+  "rent": 1,
   "available": 0
  },
- "homes_total": 5645,
+ "homes_total": 5646,
  "added": [
-  "gilbert-970-s-brewer-dr"
+  "chandler-395-n-scott-dr"
  ],
  "wrote": true
 }
