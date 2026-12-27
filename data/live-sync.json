@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-27T18:53:12Z",
+ "ran_at": "2026-12-27T23:55:03Z",
  "sources": {
   "Invitation Homes": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 19,
+   "found": 26,
    "error": null
   },
   "AMH": {
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 110,
+   "found": 106,
    "error": null
   },
   "Zumper": {
@@ -44,19 +44,19 @@
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 0,
+   "found": 2,
    "error": null,
    "note": "14 in-area homes in sitemap, 6 not yet in homes.json"
   },
   "Craigslist": {
    "ok": true,
-   "found": 11,
+   "found": 10,
    "error": null,
-   "note": "170 new postings seen, 15 detail pages fetched"
+   "note": "173 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 1546,
+   "found": 1547,
    "error": null
   },
   "Realtor.com": {
@@ -75,25 +75,25 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1905,
+ "candidates": 1910,
  "dropped": {
-  "in_homes": 1197,
+  "in_homes": 1200,
   "bad": 13,
   "merged": 0,
-  "under_floor": 695
+  "under_floor": 697
  },
  "new": 0,
  "verified": {
-  "confirmed": 1468,
-  "not_seen": 646,
-  "unchanged": 1462,
+  "confirmed": 1466,
+  "not_seen": 645,
+  "unchanged": 1466,
   "gone": 0,
-  "back": 0
+  "back": 1
  },
  "updated": {
   "photos": 0,
-  "rent": 14,
-  "available": 4
+  "rent": 2,
+  "available": 0
  },
  "homes_total": 5652,
  "added": [],
