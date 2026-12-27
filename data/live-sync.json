@@ -1,21 +1,6 @@
 {
- "ran_at": "2026-12-27T05:46:23Z",
+ "ran_at": "2026-12-27T13:17:59Z",
  "sources": {
-  "Invitation Homes": {
-   "ok": true,
-   "found": 11,
-   "error": null
-  },
-  "Progress Residential": {
-   "ok": true,
-   "found": 22,
-   "error": null
-  },
-  "AMH": {
-   "ok": true,
-   "found": 39,
-   "error": null
-  },
   "Zillow": {
    "ok": false,
    "found": 0,
@@ -26,37 +11,52 @@
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "Progress Residential": {
+   "ok": true,
+   "found": 24,
+   "error": null
+  },
+  "Invitation Homes": {
+   "ok": true,
+   "found": 11,
+   "error": null
+  },
+  "AMH": {
+   "ok": true,
+   "found": 39,
+   "error": null
+  },
   "AppFolio": {
    "ok": true,
    "found": 169,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Rentable": {
+  "Tricon Residential": {
    "ok": true,
-   "found": 110,
-   "error": null
+   "found": 0,
+   "error": null,
+   "note": "14 in-area homes in sitemap, 6 not yet in homes.json"
   },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
+  "Rentable": {
+   "ok": true,
+   "found": 103,
+   "error": null
+  },
   "Craigslist": {
    "ok": true,
    "found": 11,
    "error": null,
-   "note": "171 new postings seen, 15 detail pages fetched"
-  },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 0,
-   "error": null,
-   "note": "16 in-area homes in sitemap, 8 not yet in homes.json"
+   "note": "169 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 1547,
+   "found": 1548,
    "error": null
   },
   "Realtor.com": {
@@ -75,32 +75,27 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1909,
+ "candidates": 1905,
  "dropped": {
-  "in_homes": 1195,
+  "in_homes": 1198,
   "bad": 13,
   "merged": 0,
-  "under_floor": 697
+  "under_floor": 694
  },
- "new": 4,
+ "new": 0,
  "verified": {
-  "confirmed": 1458,
-  "not_seen": 662,
-  "unchanged": 1458,
-  "gone": 7,
-  "back": 2
+  "confirmed": 1464,
+  "not_seen": 649,
+  "unchanged": 1463,
+  "gone": 0,
+  "back": 1
  },
  "updated": {
-  "photos": 0,
-  "rent": 3,
+  "photos": 1,
+  "rent": 8,
   "available": 0
  },
  "homes_total": 5652,
- "added": [
-  "scottsdale-3600-n-hayden-rd",
-  "scottsdale-6707-e-earll-dr",
-  "gilbert-1201-e-catclaw-st",
-  "gilbert-1201-e-catclaw-st-2"
- ],
+ "added": [],
  "wrote": true
 }
