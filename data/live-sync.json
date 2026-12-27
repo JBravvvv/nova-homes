@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-26T23:40:57Z",
+ "ran_at": "2026-12-27T05:46:23Z",
  "sources": {
   "Invitation Homes": {
    "ok": true,
@@ -8,12 +8,12 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 26,
+   "found": 22,
    "error": null
   },
   "AMH": {
    "ok": true,
-   "found": 40,
+   "found": 39,
    "error": null
   },
   "Zillow": {
@@ -34,13 +34,19 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 104,
+   "found": 110,
    "error": null
   },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
+  },
+  "Craigslist": {
+   "ok": true,
+   "found": 11,
+   "error": null,
+   "note": "171 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
@@ -50,14 +56,8 @@
   },
   "Redfin": {
    "ok": true,
-   "found": 1555,
+   "found": 1547,
    "error": null
-  },
-  "Craigslist": {
-   "ok": true,
-   "found": 11,
-   "error": null,
-   "note": "170 new postings seen, 15 detail pages fetched"
   },
   "Realtor.com": {
    "ok": false,
@@ -75,27 +75,32 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1916,
+ "candidates": 1909,
  "dropped": {
   "in_homes": 1195,
   "bad": 13,
   "merged": 0,
-  "under_floor": 708
+  "under_floor": 697
  },
- "new": 0,
+ "new": 4,
  "verified": {
-  "confirmed": 1464,
-  "not_seen": 647,
-  "unchanged": 1465,
-  "gone": 0,
-  "back": 0
+  "confirmed": 1458,
+  "not_seen": 662,
+  "unchanged": 1458,
+  "gone": 7,
+  "back": 2
  },
  "updated": {
   "photos": 0,
-  "rent": 0,
+  "rent": 3,
   "available": 0
  },
- "homes_total": 5648,
- "added": [],
+ "homes_total": 5652,
+ "added": [
+  "scottsdale-3600-n-hayden-rd",
+  "scottsdale-6707-e-earll-dr",
+  "gilbert-1201-e-catclaw-st",
+  "gilbert-1201-e-catclaw-st-2"
+ ],
  "wrote": true
 }
