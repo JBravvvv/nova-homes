@@ -1,14 +1,24 @@
 {
- "ran_at": "2026-12-27T23:55:03Z",
+ "ran_at": "2026-12-28T06:34:52Z",
  "sources": {
-  "Invitation Homes": {
-   "ok": true,
-   "found": 11,
-   "error": null
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Zillow": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "Progress Residential": {
    "ok": true,
-   "found": 26,
+   "found": 21,
+   "error": null
+  },
+  "Invitation Homes": {
+   "ok": true,
+   "found": 11,
    "error": null
   },
   "AMH": {
@@ -16,47 +26,37 @@
    "found": 39,
    "error": null
   },
-  "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Trulia": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "AppFolio": {
    "ok": true,
    "found": 169,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
-  "Rentable": {
+  "Tricon Residential": {
    "ok": true,
-   "found": 106,
-   "error": null
+   "found": 0,
+   "error": null,
+   "note": "13 in-area homes in sitemap, 6 not yet in homes.json"
   },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Tricon Residential": {
+  "Rentable": {
    "ok": true,
-   "found": 2,
-   "error": null,
-   "note": "14 in-area homes in sitemap, 6 not yet in homes.json"
+   "found": 115,
+   "error": null
   },
   "Craigslist": {
    "ok": true,
    "found": 10,
    "error": null,
-   "note": "173 new postings seen, 15 detail pages fetched"
+   "note": "176 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 1547,
+   "found": 1540,
    "error": null
   },
   "Realtor.com": {
@@ -75,27 +75,31 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1910,
+ "candidates": 1905,
  "dropped": {
-  "in_homes": 1200,
+  "in_homes": 1199,
   "bad": 13,
   "merged": 0,
-  "under_floor": 697
+  "under_floor": 690
  },
- "new": 0,
+ "new": 3,
  "verified": {
-  "confirmed": 1466,
-  "not_seen": 645,
-  "unchanged": 1466,
-  "gone": 0,
-  "back": 1
+  "confirmed": 1470,
+  "not_seen": 653,
+  "unchanged": 1454,
+  "gone": 6,
+  "back": 0
  },
  "updated": {
   "photos": 0,
-  "rent": 2,
+  "rent": 3,
   "available": 0
  },
- "homes_total": 5652,
- "added": [],
+ "homes_total": 5655,
+ "added": [
+  "chandler-1190-n-burbank-ct",
+  "tempe-1123-e-loma-vista-dr",
+  "chandler-1190-n-burbank-ct-2"
+ ],
  "wrote": true
 }
