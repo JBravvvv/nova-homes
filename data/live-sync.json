@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-29T12:34:19Z",
+ "ran_at": "2026-12-29T21:13:10Z",
  "sources": {
   "Invitation Homes": {
    "ok": true,
@@ -8,18 +8,18 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 25,
+   "found": 24,
+   "error": null
+  },
+  "AMH": {
+   "ok": true,
+   "found": 40,
    "error": null
   },
   "Zillow": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "AMH": {
-   "ok": true,
-   "found": 40,
-   "error": null
   },
   "Trulia": {
    "ok": false,
@@ -28,13 +28,13 @@
   },
   "AppFolio": {
    "ok": true,
-   "found": 169,
+   "found": 168,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
   "Rentable": {
    "ok": true,
-   "found": 99,
+   "found": 106,
    "error": null
   },
   "Zumper": {
@@ -42,21 +42,21 @@
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 0,
+   "error": null,
+   "note": "30 in-area homes in sitemap, 24 not yet in homes.json"
+  },
   "Craigslist": {
    "ok": true,
    "found": 9,
    "error": null,
-   "note": "172 new postings seen, 15 detail pages fetched"
-  },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 1,
-   "error": null,
-   "note": "19 in-area homes in sitemap, 11 not yet in homes.json"
+   "note": "175 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 1550,
+   "found": 1560,
    "error": null
   },
   "Realtor.com": {
@@ -75,39 +75,34 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1904,
+ "candidates": 1918,
  "dropped": {
-  "in_homes": 1185,
+  "in_homes": 1213,
   "bad": 13,
   "merged": 1,
-  "under_floor": 694
+  "under_floor": 685
  },
- "new": 11,
+ "new": 6,
  "verified": {
-  "confirmed": 1455,
+  "confirmed": 1472,
   "not_seen": 646,
-  "unchanged": 1480,
+  "unchanged": 1475,
   "gone": 0,
   "back": 1
  },
  "updated": {
-  "photos": 1,
-  "rent": 4,
-  "available": 2
+  "photos": 3,
+  "rent": 23,
+  "available": 3
  },
- "homes_total": 5671,
+ "homes_total": 5677,
  "added": [
-  "scottsdale-12378-e-troon-vista-dr",
-  "scottsdale-7802-e-mackenzie-dr",
-  "mesa-4721-e-covina-st",
-  "gilbert-4110-e-pinto-dr",
-  "gilbert-133-e-catclaw-st",
-  "gilbert-1021-e-princeton-ave",
-  "tempe-1725-e-la-jolla-dr",
-  "tempe-2341-w-garden-dr",
-  "chandler-1171-n-monte-vista-st",
-  "gilbert-1159-s-rockwell-st",
-  "mesa-1811-s-39th-street-unit-47"
+  "arcadia-4242-n-27th-st-1",
+  "pv-6945-e-cochise-rd-108",
+  "mesa-3738-e-dover-st",
+  "mesa-163-s-111th-pl",
+  "gilbert-1526-e-beacon-dr",
+  "chandler-796-n-pleasant-dr"
  ],
  "wrote": true
 }
