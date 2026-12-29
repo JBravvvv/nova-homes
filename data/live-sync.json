@@ -1,16 +1,6 @@
 {
- "ran_at": "2026-12-29T02:58:38Z",
+ "ran_at": "2026-12-29T12:34:19Z",
  "sources": {
-  "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Trulia": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "Invitation Homes": {
    "ok": true,
    "found": 11,
@@ -21,10 +11,20 @@
    "found": 25,
    "error": null
   },
+  "Zillow": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "AMH": {
    "ok": true,
    "found": 40,
    "error": null
+  },
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "AppFolio": {
    "ok": true,
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 102,
+   "found": 99,
    "error": null
   },
   "Zumper": {
@@ -46,17 +46,17 @@
    "ok": true,
    "found": 9,
    "error": null,
-   "note": "177 new postings seen, 15 detail pages fetched"
+   "note": "172 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 0,
+   "found": 1,
    "error": null,
-   "note": "26 in-area homes in sitemap, 20 not yet in homes.json"
+   "note": "19 in-area homes in sitemap, 11 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1548,
+   "found": 1550,
    "error": null
   },
   "Realtor.com": {
@@ -77,30 +77,37 @@
  },
  "candidates": 1904,
  "dropped": {
-  "in_homes": 1202,
+  "in_homes": 1185,
   "bad": 13,
-  "merged": 0,
-  "under_floor": 685
+  "merged": 1,
+  "under_floor": 694
  },
- "new": 4,
+ "new": 11,
  "verified": {
-  "confirmed": 1469,
-  "not_seen": 652,
-  "unchanged": 1459,
-  "gone": 4,
-  "back": 4
+  "confirmed": 1455,
+  "not_seen": 646,
+  "unchanged": 1480,
+  "gone": 0,
+  "back": 1
  },
  "updated": {
-  "photos": 0,
-  "rent": 10,
-  "available": 5
+  "photos": 1,
+  "rent": 4,
+  "available": 2
  },
- "homes_total": 5660,
+ "homes_total": 5671,
  "added": [
-  "arcadia-4099-e-campbell-ave-unit-b",
-  "chandler-3312-e-bluebird-pl",
-  "mesa-10363-e-juanita-avenue",
-  "arcadia-3415-n-36th-st-unit-17"
+  "scottsdale-12378-e-troon-vista-dr",
+  "scottsdale-7802-e-mackenzie-dr",
+  "mesa-4721-e-covina-st",
+  "gilbert-4110-e-pinto-dr",
+  "gilbert-133-e-catclaw-st",
+  "gilbert-1021-e-princeton-ave",
+  "tempe-1725-e-la-jolla-dr",
+  "tempe-2341-w-garden-dr",
+  "chandler-1171-n-monte-vista-st",
+  "gilbert-1159-s-rockwell-st",
+  "mesa-1811-s-39th-street-unit-47"
  ],
  "wrote": true
 }
