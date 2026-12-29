@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-28T19:01:49Z",
+ "ran_at": "2026-12-29T02:58:38Z",
  "sources": {
   "Zillow": {
    "ok": false,
@@ -23,40 +23,40 @@
   },
   "AMH": {
    "ok": true,
-   "found": 39,
-   "error": null
-  },
-  "Rentable": {
-   "ok": true,
-   "found": 105,
+   "found": 40,
    "error": null
   },
   "AppFolio": {
    "ok": true,
-   "found": 168,
+   "found": 169,
    "error": null,
    "note": "21 manager sites; 0 failed"
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 102,
+   "error": null
   },
   "Zumper": {
    "ok": false,
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 0,
-   "error": null,
-   "note": "17 in-area homes in sitemap, 8 not yet in homes.json"
-  },
   "Craigslist": {
    "ok": true,
    "found": 9,
    "error": null,
-   "note": "175 new postings seen, 15 detail pages fetched"
+   "note": "177 new postings seen, 15 detail pages fetched"
+  },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 0,
+   "error": null,
+   "note": "26 in-area homes in sitemap, 20 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1543,
+   "found": 1548,
    "error": null
   },
   "Realtor.com": {
@@ -75,29 +75,32 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1900,
+ "candidates": 1904,
  "dropped": {
-  "in_homes": 1200,
+  "in_homes": 1202,
   "bad": 13,
   "merged": 0,
-  "under_floor": 686
+  "under_floor": 685
  },
- "new": 1,
+ "new": 4,
  "verified": {
-  "confirmed": 1470,
-  "not_seen": 645,
-  "unchanged": 1460,
-  "gone": 0,
-  "back": 1
+  "confirmed": 1469,
+  "not_seen": 652,
+  "unchanged": 1459,
+  "gone": 4,
+  "back": 4
  },
  "updated": {
-  "photos": 1,
-  "rent": 14,
-  "available": 4
+  "photos": 0,
+  "rent": 10,
+  "available": 5
  },
- "homes_total": 5656,
+ "homes_total": 5660,
  "added": [
-  "tempe-227-e-ellis-dr"
+  "arcadia-4099-e-campbell-ave-unit-b",
+  "chandler-3312-e-bluebird-pl",
+  "mesa-10363-e-juanita-avenue",
+  "arcadia-3415-n-36th-st-unit-17"
  ],
  "wrote": true
 }
