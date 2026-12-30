@@ -1,21 +1,6 @@
 {
- "ran_at": "2026-12-30T11:53:59Z",
+ "ran_at": "2026-12-30T19:32:44Z",
  "sources": {
-  "Invitation Homes": {
-   "ok": true,
-   "found": 11,
-   "error": null
-  },
-  "Progress Residential": {
-   "ok": true,
-   "found": 29,
-   "error": null
-  },
-  "AMH": {
-   "ok": true,
-   "found": 39,
-   "error": null
-  },
   "Zillow": {
    "ok": false,
    "found": 0,
@@ -26,16 +11,31 @@
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "Rentable": {
+  "Invitation Homes": {
    "ok": true,
-   "found": 105,
+   "found": 10,
+   "error": null
+  },
+  "Progress Residential": {
+   "ok": true,
+   "found": 24,
+   "error": null
+  },
+  "AMH": {
+   "ok": true,
+   "found": 39,
    "error": null
   },
   "AppFolio": {
    "ok": true,
-   "found": 166,
+   "found": 168,
    "error": null,
    "note": "21 manager sites; 0 failed"
+  },
+  "Rentable": {
+   "ok": true,
+   "found": 102,
+   "error": null
   },
   "Zumper": {
    "ok": false,
@@ -46,18 +46,18 @@
    "ok": true,
    "found": 0,
    "error": null,
-   "note": "26 in-area homes in sitemap, 19 not yet in homes.json"
+   "note": "22 in-area homes in sitemap, 19 not yet in homes.json"
+  },
+  "Redfin": {
+   "ok": true,
+   "found": 1677,
+   "error": null
   },
   "Craigslist": {
    "ok": true,
    "found": 9,
    "error": null,
-   "note": "173 new postings seen, 15 detail pages fetched"
-  },
-  "Redfin": {
-   "ok": true,
-   "found": 1670,
-   "error": null
+   "note": "178 new postings seen, 15 detail pages fetched"
   },
   "Realtor.com": {
    "ok": false,
@@ -77,38 +77,32 @@
  },
  "candidates": 2029,
  "dropped": {
-  "in_homes": 1291,
+  "in_homes": 1311,
   "bad": 13,
-  "merged": 3,
-  "under_floor": 710
+  "merged": 0,
+  "under_floor": 699
  },
- "new": 12,
+ "new": 6,
  "verified": {
-  "confirmed": 1554,
-  "not_seen": 643,
-  "unchanged": 1475,
+  "confirmed": 1570,
+  "not_seen": 640,
+  "unchanged": 1476,
   "gone": 0,
-  "back": 1
+  "back": 2
  },
  "updated": {
   "photos": 3,
-  "rent": 3,
-  "available": 4
+  "rent": 10,
+  "available": 8
  },
- "homes_total": 5701,
+ "homes_total": 5707,
  "added": [
-  "scottsdale-7647-e-nogales-rd",
-  "scottsdale-7527-e-pleasant-run-unit-7527",
-  "mesa-1938-n-55th-pl",
-  "mesa-1943-n-55th-pl",
-  "chandler-2299-e-peach-tree-dr",
-  "chandler-423-s-kingston-ct",
-  "chandler-1398-w-enfield-way",
-  "chandler-35-s-fairway-ct",
-  "chandler-1893-w-homestead-dr",
-  "chandler-1893-w-homestead-dr-2",
-  "scottsdale-7647-e-nogales-rd-2",
-  "scottsdale-8544-e-plaza-ave"
+  "tempe-850-s-river-dr-1097",
+  "gilbert-595-e-stottler-dr",
+  "gilbert-4161-e-bonanza-rd",
+  "chandler-978-w-ebony-dr",
+  "tempe-5603-s-outrigger-rd",
+  "tempe-1207-w-15th-st"
  ],
  "wrote": true
 }
