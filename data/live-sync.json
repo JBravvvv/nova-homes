@@ -1,24 +1,14 @@
 {
- "ran_at": "2026-12-30T02:42:44Z",
+ "ran_at": "2026-12-30T11:53:59Z",
  "sources": {
-  "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "Invitation Homes": {
    "ok": true,
    "found": 11,
    "error": null
   },
-  "Trulia": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "Progress Residential": {
    "ok": true,
-   "found": 22,
+   "found": 29,
    "error": null
   },
   "AMH": {
@@ -26,16 +16,26 @@
    "found": 39,
    "error": null
   },
+  "Zillow": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "Rentable": {
    "ok": true,
-   "found": 104,
+   "found": 105,
    "error": null
   },
-  "Craigslist": {
+  "AppFolio": {
    "ok": true,
-   "found": 9,
+   "found": 166,
    "error": null,
-   "note": "178 new postings seen, 15 detail pages fetched"
+   "note": "21 manager sites; 0 failed"
   },
   "Zumper": {
    "ok": false,
@@ -44,20 +44,20 @@
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 1,
+   "found": 0,
    "error": null,
-   "note": "27 in-area homes in sitemap, 21 not yet in homes.json"
+   "note": "26 in-area homes in sitemap, 19 not yet in homes.json"
+  },
+  "Craigslist": {
+   "ok": true,
+   "found": 9,
+   "error": null,
+   "note": "173 new postings seen, 15 detail pages fetched"
   },
   "Redfin": {
    "ok": true,
-   "found": 1674,
+   "found": 1670,
    "error": null
-  },
-  "AppFolio": {
-   "ok": true,
-   "found": 131,
-   "error": null,
-   "note": "21 manager sites; 2 failed: strattonvantage: The read operation timed out; wemanageaz: The read operation timed out"
   },
   "Realtor.com": {
    "ok": false,
@@ -75,40 +75,40 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1991,
+ "candidates": 2029,
  "dropped": {
-  "in_homes": 1276,
+  "in_homes": 1291,
   "bad": 13,
-  "merged": 0,
-  "under_floor": 690
+  "merged": 3,
+  "under_floor": 710
  },
  "new": 12,
  "verified": {
-  "confirmed": 1550,
-  "not_seen": 657,
-  "unchanged": 1457,
-  "gone": 5,
-  "back": 65
+  "confirmed": 1554,
+  "not_seen": 643,
+  "unchanged": 1475,
+  "gone": 0,
+  "back": 1
  },
  "updated": {
-  "photos": 9,
-  "rent": 12,
-  "available": 6
+  "photos": 3,
+  "rent": 3,
+  "available": 4
  },
- "homes_total": 5689,
+ "homes_total": 5701,
  "added": [
-  "ahwatukee-2218-e-desert-trumpet-rd",
-  "scottsdale-19777-n-76th-st-1349",
-  "scottsdale-5008-e-shady-glen-ave",
-  "scottsdale-9551-e-redfield-rd-1054",
-  "scottsdale-4354-n-82nd-st-213",
-  "scottsdale-6520-e-osborn-rd",
-  "gilbert-2721-s-decatur-dr-101",
-  "gilbert-2089-e-oriole-dr",
-  "gilbert-4154-e-santa-fe-ln",
-  "tempe-1005-e-8th-st-1009",
-  "tempe-675-s-roosevelt-st-5004",
-  "scottsdale-7625-e-camelback-rd-125a"
+  "scottsdale-7647-e-nogales-rd",
+  "scottsdale-7527-e-pleasant-run-unit-7527",
+  "mesa-1938-n-55th-pl",
+  "mesa-1943-n-55th-pl",
+  "chandler-2299-e-peach-tree-dr",
+  "chandler-423-s-kingston-ct",
+  "chandler-1398-w-enfield-way",
+  "chandler-35-s-fairway-ct",
+  "chandler-1893-w-homestead-dr",
+  "chandler-1893-w-homestead-dr-2",
+  "scottsdale-7647-e-nogales-rd-2",
+  "scottsdale-8544-e-plaza-ave"
  ],
  "wrote": true
 }
