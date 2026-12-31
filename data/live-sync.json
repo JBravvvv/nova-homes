@@ -1,24 +1,14 @@
 {
- "ran_at": "2026-12-31T01:03:27Z",
+ "ran_at": "2026-12-31T09:27:05Z",
  "sources": {
-  "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "Invitation Homes": {
    "ok": true,
    "found": 10,
    "error": null
   },
-  "Trulia": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "Progress Residential": {
    "ok": true,
-   "found": 30,
+   "found": 21,
    "error": null
   },
   "AMH": {
@@ -26,15 +16,25 @@
    "found": 39,
    "error": null
   },
+  "Zillow": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "AppFolio": {
    "ok": true,
-   "found": 165,
+   "found": 164,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
   "Rentable": {
    "ok": true,
-   "found": 82,
+   "found": 90,
    "error": null
   },
   "Zumper": {
@@ -50,13 +50,13 @@
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 6,
+   "found": 1,
    "error": null,
-   "note": "27 in-area homes in sitemap, 23 not yet in homes.json"
+   "note": "14 in-area homes in sitemap, 6 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1677,
+   "found": 1670,
    "error": null
   },
   "Realtor.com": {
@@ -75,37 +75,33 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2018,
+ "candidates": 2004,
  "dropped": {
-  "in_homes": 1302,
+  "in_homes": 1298,
   "bad": 12,
   "merged": 0,
-  "under_floor": 695
+  "under_floor": 689
  },
- "new": 9,
+ "new": 5,
  "verified": {
   "confirmed": 1561,
-  "not_seen": 675,
-  "unchanged": 1456,
-  "gone": 10,
-  "back": 0
+  "not_seen": 659,
+  "unchanged": 1473,
+  "gone": 0,
+  "back": 2
  },
  "updated": {
   "photos": 4,
-  "rent": 5,
-  "available": 0
+  "rent": 3,
+  "available": 3
  },
- "homes_total": 5716,
+ "homes_total": 5721,
  "added": [
-  "arcadia-4525-n-40th-st-9",
-  "arcadia-4525-n-40th-st-4",
-  "scottsdale-7121-e-rancho-vista-dr",
-  "scottsdale-7825-e-mckinley-st",
-  "mesa-3309-s-lotus",
-  "gilbert-4049-e-maplewood-st",
-  "gilbert-3262-e-woodside-way",
-  "chandler-1415-e-mulberry-dr",
-  "scottsdale-7347-e-thornwood-dr"
+  "scottsdale-18997-n-90th-way",
+  "gilbert-495-n-ranger-trl",
+  "gilbert-994-s-olympic-dr",
+  "gilbert-124-e-cullumber-ave",
+  "gilbert-3320-e-chickadee-rd"
  ],
  "wrote": true
 }
