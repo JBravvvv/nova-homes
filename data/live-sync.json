@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-31T09:27:05Z",
+ "ran_at": "2026-12-31T17:54:53Z",
  "sources": {
   "Invitation Homes": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 21,
+   "found": 25,
    "error": null
   },
   "AMH": {
@@ -28,13 +28,13 @@
   },
   "AppFolio": {
    "ok": true,
-   "found": 164,
+   "found": 163,
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
   "Rentable": {
    "ok": true,
-   "found": 90,
+   "found": 83,
    "error": null
   },
   "Zumper": {
@@ -46,17 +46,17 @@
    "ok": true,
    "found": 9,
    "error": null,
-   "note": "175 new postings seen, 15 detail pages fetched"
+   "note": "178 new postings seen, 15 detail pages fetched"
   },
   "Tricon Residential": {
    "ok": true,
    "found": 1,
    "error": null,
-   "note": "14 in-area homes in sitemap, 6 not yet in homes.json"
+   "note": "19 in-area homes in sitemap, 11 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1670,
+   "found": 1664,
    "error": null
   },
   "Realtor.com": {
@@ -75,33 +75,31 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 2004,
+ "candidates": 1994,
  "dropped": {
-  "in_homes": 1298,
+  "in_homes": 1296,
   "bad": 12,
   "merged": 0,
-  "under_floor": 689
+  "under_floor": 683
  },
- "new": 5,
+ "new": 3,
  "verified": {
-  "confirmed": 1561,
-  "not_seen": 659,
-  "unchanged": 1473,
+  "confirmed": 1547,
+  "not_seen": 657,
+  "unchanged": 1495,
   "gone": 0,
-  "back": 2
+  "back": 1
  },
  "updated": {
-  "photos": 4,
-  "rent": 3,
-  "available": 3
+  "photos": 2,
+  "rent": 12,
+  "available": 2
  },
- "homes_total": 5721,
+ "homes_total": 5724,
  "added": [
-  "scottsdale-18997-n-90th-way",
-  "gilbert-495-n-ranger-trl",
-  "gilbert-994-s-olympic-dr",
-  "gilbert-124-e-cullumber-ave",
-  "gilbert-3320-e-chickadee-rd"
+  "mesa-1947-n-55th-pl",
+  "gilbert-2606-e-bart-st",
+  "tempe-3822-s-dorsey"
  ],
  "wrote": true
 }
