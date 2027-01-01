@@ -1,21 +1,6 @@
 {
- "ran_at": "2027-01-01T16:42:54Z",
+ "ran_at": "2027-01-01T23:38:42Z",
  "sources": {
-  "Invitation Homes": {
-   "ok": true,
-   "found": 10,
-   "error": null
-  },
-  "Progress Residential": {
-   "ok": true,
-   "found": 26,
-   "error": null
-  },
-  "AMH": {
-   "ok": true,
-   "found": 39,
-   "error": null
-  },
   "Zillow": {
    "ok": false,
    "found": 0,
@@ -26,6 +11,21 @@
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "Invitation Homes": {
+   "ok": true,
+   "found": 10,
+   "error": null
+  },
+  "Progress Residential": {
+   "ok": true,
+   "found": 22,
+   "error": null
+  },
+  "AMH": {
+   "ok": true,
+   "found": 38,
+   "error": null
+  },
   "AppFolio": {
    "ok": true,
    "found": 164,
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 83,
+   "found": 77,
    "error": null
   },
   "Zumper": {
@@ -42,21 +42,21 @@
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Tricon Residential": {
-   "ok": true,
-   "found": 1,
-   "error": null,
-   "note": "19 in-area homes in sitemap, 11 not yet in homes.json"
-  },
   "Craigslist": {
    "ok": true,
    "found": 11,
    "error": null,
-   "note": "175 new postings seen, 15 detail pages fetched"
+   "note": "181 new postings seen, 15 detail pages fetched"
+  },
+  "Tricon Residential": {
+   "ok": true,
+   "found": 2,
+   "error": null,
+   "note": "19 in-area homes in sitemap, 11 not yet in homes.json"
   },
   "Redfin": {
    "ok": true,
-   "found": 1640,
+   "found": 1642,
    "error": null
   },
   "Realtor.com": {
@@ -75,37 +75,29 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1974,
+ "candidates": 1966,
  "dropped": {
-  "in_homes": 1272,
+  "in_homes": 1283,
   "bad": 12,
   "merged": 0,
-  "under_floor": 681
+  "under_floor": 670
  },
- "new": 9,
+ "new": 1,
  "verified": {
-  "confirmed": 1534,
-  "not_seen": 672,
-  "unchanged": 1487,
+  "confirmed": 1546,
+  "not_seen": 668,
+  "unchanged": 1490,
   "gone": 0,
-  "back": 6
+  "back": 2
  },
  "updated": {
-  "photos": 2,
-  "rent": 3,
-  "available": 2
+  "photos": 1,
+  "rent": 2,
+  "available": 6
  },
- "homes_total": 5737,
+ "homes_total": 5738,
  "added": [
-  "arcadia-2732-e-roma-ave",
-  "arcadia-4429-n-23rd-pl",
-  "scottsdale-16420-n-thompson-peak-pkwy-2101",
-  "scottsdale-7329-n-via-camello-del-norte-115",
-  "mesa-4542-e-gary-st",
-  "mesa-10704-e-enid-ave",
-  "mesa-7418-e-farmdale-ave",
-  "tempe-417-w-el-freda-rd",
-  "tempe-1633-e-la-jolla-dr"
+  "mesa-2707-s-flint-cir"
  ],
  "wrote": true
 }
