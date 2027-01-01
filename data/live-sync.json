@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-31T23:37:55Z",
+ "ran_at": "2027-01-01T06:55:44Z",
  "sources": {
   "Invitation Homes": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 23,
+   "found": 32,
    "error": null
   },
   "AMH": {
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 84,
+   "found": 86,
    "error": null
   },
   "Zumper": {
@@ -42,22 +42,22 @@
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Craigslist": {
+  "Redfin": {
    "ok": true,
-   "found": 10,
-   "error": null,
-   "note": "176 new postings seen, 15 detail pages fetched"
+   "found": 1652,
+   "error": null
   },
   "Tricon Residential": {
    "ok": true,
    "found": 1,
    "error": null,
-   "note": "16 in-area homes in sitemap, 13 not yet in homes.json"
+   "note": "27 in-area homes in sitemap, 25 not yet in homes.json"
   },
-  "Redfin": {
+  "Craigslist": {
    "ok": true,
-   "found": 1666,
-   "error": null
+   "found": 11,
+   "error": null,
+   "note": "176 new postings seen, 15 detail pages fetched"
   },
   "Realtor.com": {
    "ok": false,
@@ -75,31 +75,29 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1997,
+ "candidates": 1995,
  "dropped": {
-  "in_homes": 1295,
+  "in_homes": 1297,
   "bad": 12,
   "merged": 0,
-  "under_floor": 687
+  "under_floor": 685
  },
- "new": 3,
+ "new": 1,
  "verified": {
-  "confirmed": 1558,
-  "not_seen": 657,
-  "unchanged": 1488,
-  "gone": 21,
+  "confirmed": 1542,
+  "not_seen": 681,
+  "unchanged": 1463,
+  "gone": 0,
   "back": 1
  },
  "updated": {
-  "photos": 1,
-  "rent": 5,
-  "available": 8
+  "photos": 5,
+  "rent": 4,
+  "available": 0
  },
- "homes_total": 5727,
+ "homes_total": 5728,
  "added": [
-  "mesa-621-w-los-lagos-vista-ave",
-  "mesa-1817-w-portobello-ave",
-  "tempe-9786-s-la-rosa-dr"
+  "chandler-2646-e-riviera-dr"
  ],
  "wrote": true
 }
