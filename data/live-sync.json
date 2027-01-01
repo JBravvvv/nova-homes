@@ -1,5 +1,5 @@
 {
- "ran_at": "2027-01-01T06:55:44Z",
+ "ran_at": "2027-01-01T16:42:54Z",
  "sources": {
   "Invitation Homes": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Progress Residential": {
    "ok": true,
-   "found": 32,
+   "found": 26,
    "error": null
   },
   "AMH": {
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 86,
+   "found": 83,
    "error": null
   },
   "Zumper": {
@@ -42,22 +42,22 @@
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Redfin": {
-   "ok": true,
-   "found": 1652,
-   "error": null
-  },
   "Tricon Residential": {
    "ok": true,
    "found": 1,
    "error": null,
-   "note": "27 in-area homes in sitemap, 25 not yet in homes.json"
+   "note": "19 in-area homes in sitemap, 11 not yet in homes.json"
   },
   "Craigslist": {
    "ok": true,
    "found": 11,
    "error": null,
-   "note": "176 new postings seen, 15 detail pages fetched"
+   "note": "175 new postings seen, 15 detail pages fetched"
+  },
+  "Redfin": {
+   "ok": true,
+   "found": 1640,
+   "error": null
   },
   "Realtor.com": {
    "ok": false,
@@ -75,29 +75,37 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1995,
+ "candidates": 1974,
  "dropped": {
-  "in_homes": 1297,
+  "in_homes": 1272,
   "bad": 12,
   "merged": 0,
-  "under_floor": 685
+  "under_floor": 681
  },
- "new": 1,
+ "new": 9,
  "verified": {
-  "confirmed": 1542,
-  "not_seen": 681,
-  "unchanged": 1463,
+  "confirmed": 1534,
+  "not_seen": 672,
+  "unchanged": 1487,
   "gone": 0,
-  "back": 1
+  "back": 6
  },
  "updated": {
-  "photos": 5,
-  "rent": 4,
-  "available": 0
+  "photos": 2,
+  "rent": 3,
+  "available": 2
  },
- "homes_total": 5728,
+ "homes_total": 5737,
  "added": [
-  "chandler-2646-e-riviera-dr"
+  "arcadia-2732-e-roma-ave",
+  "arcadia-4429-n-23rd-pl",
+  "scottsdale-16420-n-thompson-peak-pkwy-2101",
+  "scottsdale-7329-n-via-camello-del-norte-115",
+  "mesa-4542-e-gary-st",
+  "mesa-10704-e-enid-ave",
+  "mesa-7418-e-farmdale-ave",
+  "tempe-417-w-el-freda-rd",
+  "tempe-1633-e-la-jolla-dr"
  ],
  "wrote": true
 }
