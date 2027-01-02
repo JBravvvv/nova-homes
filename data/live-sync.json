@@ -1,12 +1,7 @@
 {
- "ran_at": "2027-01-01T23:38:42Z",
+ "ran_at": "2027-01-02T06:16:29Z",
  "sources": {
   "Zillow": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -16,9 +11,14 @@
    "found": 10,
    "error": null
   },
+  "Trulia": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "Progress Residential": {
    "ok": true,
-   "found": 22,
+   "found": 33,
    "error": null
   },
   "AMH": {
@@ -34,7 +34,7 @@
   },
   "Rentable": {
    "ok": true,
-   "found": 77,
+   "found": 89,
    "error": null
   },
   "Zumper": {
@@ -42,22 +42,22 @@
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Craigslist": {
+  "Redfin": {
    "ok": true,
-   "found": 11,
-   "error": null,
-   "note": "181 new postings seen, 15 detail pages fetched"
+   "found": 1624,
+   "error": null
   },
   "Tricon Residential": {
    "ok": true,
-   "found": 2,
+   "found": 0,
    "error": null,
-   "note": "19 in-area homes in sitemap, 11 not yet in homes.json"
+   "note": "26 in-area homes in sitemap, 18 not yet in homes.json"
   },
-  "Redfin": {
+  "Craigslist": {
    "ok": true,
-   "found": 1642,
-   "error": null
+   "found": 12,
+   "error": null,
+   "note": "182 new postings seen, 15 detail pages fetched"
   },
   "Realtor.com": {
    "ok": false,
@@ -75,29 +75,29 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1966,
+ "candidates": 1970,
  "dropped": {
-  "in_homes": 1283,
+  "in_homes": 1281,
   "bad": 12,
   "merged": 0,
-  "under_floor": 670
+  "under_floor": 676
  },
  "new": 1,
  "verified": {
-  "confirmed": 1546,
-  "not_seen": 668,
-  "unchanged": 1490,
-  "gone": 0,
-  "back": 2
+  "confirmed": 1535,
+  "not_seen": 698,
+  "unchanged": 1472,
+  "gone": 26,
+  "back": 0
  },
  "updated": {
   "photos": 1,
-  "rent": 2,
-  "available": 6
+  "rent": 4,
+  "available": 1
  },
- "homes_total": 5738,
+ "homes_total": 5739,
  "added": [
-  "mesa-2707-s-flint-cir"
+  "chandler-2210-w-knox-rd"
  ],
  "wrote": true
 }
