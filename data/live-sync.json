@@ -1,7 +1,12 @@
 {
- "ran_at": "2027-01-02T06:16:29Z",
+ "ran_at": "2027-01-02T13:52:40Z",
  "sources": {
   "Zillow": {
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Trulia": {
    "ok": false,
    "found": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -11,19 +16,9 @@
    "found": 10,
    "error": null
   },
-  "Trulia": {
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "Progress Residential": {
    "ok": true,
-   "found": 33,
-   "error": null
-  },
-  "AMH": {
-   "ok": true,
-   "found": 38,
+   "found": 23,
    "error": null
   },
   "AppFolio": {
@@ -32,9 +27,14 @@
    "error": null,
    "note": "21 manager sites; 0 failed"
   },
+  "AMH": {
+   "ok": true,
+   "found": 37,
+   "error": null
+  },
   "Rentable": {
    "ok": true,
-   "found": 89,
+   "found": 83,
    "error": null
   },
   "Zumper": {
@@ -42,22 +42,22 @@
    "found": 0,
    "error": "RuntimeError: no __PRELOADED_STATE__"
   },
-  "Redfin": {
-   "ok": true,
-   "found": 1624,
-   "error": null
-  },
   "Tricon Residential": {
    "ok": true,
    "found": 0,
    "error": null,
-   "note": "26 in-area homes in sitemap, 18 not yet in homes.json"
+   "note": "17 in-area homes in sitemap, 9 not yet in homes.json"
   },
   "Craigslist": {
    "ok": true,
    "found": 12,
    "error": null,
    "note": "182 new postings seen, 15 detail pages fetched"
+  },
+  "Redfin": {
+   "ok": true,
+   "found": 1623,
+   "error": null
   },
   "Realtor.com": {
    "ok": false,
@@ -75,29 +75,29 @@
    "error": "skipped: client-rendered, no public JSON"
   }
  },
- "candidates": 1970,
+ "candidates": 1952,
  "dropped": {
-  "in_homes": 1281,
-  "bad": 12,
+  "in_homes": 1267,
+  "bad": 11,
   "merged": 0,
-  "under_floor": 676
+  "under_floor": 673
  },
  "new": 1,
  "verified": {
   "confirmed": 1535,
-  "not_seen": 698,
-  "unchanged": 1472,
-  "gone": 26,
-  "back": 0
+  "not_seen": 667,
+  "unchanged": 1480,
+  "gone": 0,
+  "back": 2
  },
  "updated": {
   "photos": 1,
-  "rent": 4,
+  "rent": 3,
   "available": 1
  },
- "homes_total": 5739,
+ "homes_total": 5740,
  "added": [
-  "chandler-2210-w-knox-rd"
+  "chandler-190-s-hazelton-dr"
  ],
  "wrote": true
 }
